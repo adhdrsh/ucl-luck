@@ -1,10 +1,10 @@
 # Live scorecard
 
-Last updated 2026-12-04 06:10 UTC. Predictions are made before kick-off and never changed afterwards.
+Last updated 2026-12-05 14:36 UTC. Predictions are made before kick-off and never changed afterwards.
 
-- Predictions in the ledger: 155
-- Matches played and scored: 154
-- Brier on 154 matches with closing odds: model 0.5696, bookmakers 0.5565 (lower is better)
+- Predictions in the ledger: 191
+- Matches played and scored: 155
+- Brier on 155 matches with closing odds: model 0.5711, bookmakers 0.5583 (lower is better)
 
 ## Strongest clubs now
 
