@@ -1,6 +1,6 @@
 # Live scorecard
 
-Last updated 2026-12-05 14:36 UTC. Predictions are made before kick-off and never changed afterwards.
+Last updated 2026-12-06 14:35 UTC. Predictions are made before kick-off and never changed afterwards.
 
 - Predictions in the ledger: 191
 - Matches played and scored: 155
@@ -28,7 +28,7 @@ Against an average big-five club this season, on a neutral pitch.
 | 14 | Como | 1.4 | 0.9 | 48% |
 | 15 | Leverkusen | 1.6 | 1.2 | 47% |
 | 16 | Bournemouth | 1.5 | 1.0 | 47% |
-| 17 | Newcastle | 1.6 | 1.1 | 47% |
+| 17 | Newcastle | 1.6 | 1.2 | 47% |
 | 18 | Chelsea | 1.6 | 1.2 | 47% |
 | 19 | RB Leipzig | 1.7 | 1.2 | 46% |
 | 20 | Lens | 1.5 | 1.1 | 46% |
