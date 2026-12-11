@@ -8,20 +8,20 @@
   <meta property="og:title" content="How much of a Champions League knockout is luck?">
   <meta property="og:description" content="Every knockout tie since 2012-13, with each team's chance before the first leg. Picking the favourite is right about 7 times in 10, so most of a knockout tie is luck.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://kgadharsh.github.io/ucl-luck/">
-  <meta property="og:image" content="https://kgadharsh.github.io/ucl-luck/preview.png">
+  <meta property="og:url" content="https://adhdrsh.github.io/ucl-luck/">
+  <meta property="og:image" content="https://adhdrsh.github.io/ucl-luck/preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="How much of a Champions League knockout is luck? 32% average underdog chance, and each champion's chance of its whole run.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="How much of a Champions League knockout is luck?">
   <meta name="twitter:description" content="Every knockout tie since 2012-13, with each team's chance before the first leg. Picking the favourite is right about 7 times in 10, so most of a knockout tie is luck.">
-  <meta name="twitter:image" content="https://kgadharsh.github.io/ucl-luck/preview.png">
+  <meta name="twitter:image" content="https://adhdrsh.github.io/ucl-luck/preview.png">
   <link rel="icon" type="image/svg+xml" href="logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
-  <link rel="stylesheet" href="style.css?v=44">
+  <link rel="stylesheet" href="style.css?v=47">
   <script>
     // Before anything paints or draws: mark that JS is on, and apply a saved light/dark choice,
     // so charts are never drawn in the system theme's colours and the page doesn't flash.
@@ -30,6 +30,7 @@
   </script>
 </head>
 <body>
+  <a class="skip" href="#top">Skip to the page</a>
   <section class="mast" aria-label="Edition">
     <div class="wrap mast-row">
       <span class="mast-meta">Champions League knockouts, <span data-fill="seasons"></span></span>
@@ -46,17 +47,17 @@
   <header class="top">
     <div class="wrap top-row">
       <span class="brand" title="Look closely: UCL is hiding in LUCK">Knockout <span class="hint">Luc</span>k</span>
-      <nav>
+      <nav aria-label="Sections">
         <a href="#runs">Champions</a>
-        <a href="#forecast" hidden>Who'll win?</a>
-        <a href="#matters" hidden>Key matches</a>
         <a href="#skill">Skill vs luck</a>
+        <a href="#blind-spot">Real Madrid</a>
         <a href="#butterfly">What if?</a>
         <a href="#comeback">Comebacks</a>
         <a href="#wild">Wild seasons</a>
         <a href="#ties">Every tie</a>
-        <a href="#blind-spot">Real Madrid</a>
         <a href="#honest">Is the model honest?</a>
+        <a href="#forecast" hidden>Who'll win?</a>
+        <a href="#matters" hidden>Key matches</a>
         <a href="#live">Live</a>
       </nav>
     </div>
@@ -113,38 +114,6 @@
       <div class="path" id="runs-path" aria-live="polite"></div>
     </section>
 
-    <section id="forecast" class="card" hidden>
-      <h2 id="fc-title">Who'll win this season?</h2>
-      <p class="sub" id="fc-sub"></p>
-      <div class="fc-scroll">
-        <table class="table fc" id="fc-table">
-          <caption class="sr">Each club's chance of reaching each stage of the Champions League, from the simulated seasons. Use the headings to sort.</caption>
-          <thead><tr id="fc-head"></tr></thead>
-          <tbody></tbody>
-        </table>
-      </div>
-      <button class="more" id="fc-more" type="button"></button>
-      <p class="swing" id="fc-text"></p>
-      <p class="small" id="fc-new" hidden></p>
-      <div class="fc-history" id="fc-history" hidden>
-        <h3>How the title odds have moved</h3>
-        <p class="swing" id="fc-history-note"></p>
-      </div>
-      <details class="nerds" id="fc-how">
-        <summary>How this is worked out</summary>
-        <ul class="fc-how" id="fc-how-list"></ul>
-      </details>
-    </section>
-
-    <section id="matters" class="card" hidden>
-      <h2>The matches that matter most</h2>
-      <p class="sub" id="mm-sub"></p>
-      <div class="filters"><label>Show me <select id="mm-pick"></select></label></div>
-      <p class="swing" id="mm-lead" aria-live="polite"></p>
-      <div class="mm-grid" id="mm-grid"></div>
-      <p class="small" id="mm-note"></p>
-    </section>
-
     <section id="skill" class="card">
       <h2>One tie is a lottery. A season isn't.</h2>
       <p class="sub" id="sk-sub"></p>
@@ -153,6 +122,37 @@
       <details class="nerds" id="sk-how">
         <summary>How this is worked out</summary>
         <ul class="fc-how" id="sk-how-list"></ul>
+      </details>
+    </section>
+
+    <section id="blind-spot" class="card">
+      <h2>Luck, or a blind spot? Real Madrid</h2>
+      <p class="sub">How many ties each club won, against how many the model expected it to win (clubs with at least 8 ties). Most clubs sit close to what the model expected. One doesn't.</p>
+      <div class="legend" id="clubs-legend"></div>
+      <div class="chart" id="clubs-chart" role="img" aria-label="Expected and actual ties won per club"></div>
+      <div class="note">
+        <p><b>Real Madrid went through <span data-fill="real-won"></span> ties when the model expected <span data-fill="real-expected"></span>.</b> If the model were right, that would happen about once in <span data-fill="real-odds"></span> tries. <span id="real-sel">That is for Real Madrid on its own. I noticed Real Madrid before testing them, so the fairer question is how often the most unusual of all <span data-fill="real-sel-clubs"></span> clubs with at least <span data-fill="real-sel-min"></span> ties would look this extreme if every tie followed the model. It would still happen only about once in <span data-fill="real-sel-odds"></span> tries.</span> The model rates Real Madrid accurately in La Liga, but in Champions League knockout matches they take about a third of a point a match more than expected.</p>
+        <p id="rm-lead">So part of Real Madrid's "luck" isn't luck. Either they lift their level for these matches, or something that matters here isn't visible in league results.</p>
+      </div>
+      <details class="rm nerds" id="rm" hidden>
+        <summary>Read the full analysis: two checks, then what I make of them</summary>
+        <h3>Is it just a lucky streak? Two checks</h3>
+        <div class="split">
+          <div>
+            <h4>Where the extra wins came from</h4>
+            <p class="small">Each tie Real Madrid played, sorted by how it ended. Hollow dot: how many the model expected. Solid dot: what happened.</p>
+            <div class="legend" id="rm-split-legend"></div>
+            <div class="chart" id="rm-split" role="img" aria-label="Real Madrid's ties by how they ended, against how many the model expected"></div>
+          </div>
+          <div>
+            <h4>Did it last?</h4>
+            <p class="small">The same count for each half of the 14 seasons. A lucky run fades, while a real edge carries on. Hollow dot: how many ties the model expected Real Madrid to win. Solid dot: how many they won.</p>
+            <div class="legend" id="rm-last-legend"></div>
+            <div class="chart" id="rm-last" role="img" aria-label="Real Madrid's ties won in the first seven seasons and in the last seven, against how many the model expected"></div>
+            <p class="small" id="rm-last-note"></p>
+          </div>
+        </div>
+        <div class="note" id="rm-verdict"></div>
       </details>
     </section>
 
@@ -167,14 +167,15 @@
         <span class="small" id="bf-share-status" role="status"></span>
       </div>
       <p class="small" id="bf-note"></p>
-      <p class="small">The percentage beside each club is its chance of winning that tie. Click a club to make it win.</p>
+      <p class="small">The percentage beside each club is its chance of winning that tie. Pick a club to make it win.</p>
       <div class="bf-grid">
+        <p class="swing" id="bf-swing" aria-live="polite"></p>
         <div class="bracket" id="bf-bracket"></div>
         <div>
           <h3>Chance of winning the trophy</h3>
           <div class="legend" id="bf-legend"></div>
           <div class="chart" id="bf-chart" role="img" aria-label="Each club's chance of winning the trophy, before and after your picks"></div>
-          <p class="swing" id="bf-swing" aria-live="polite"></p>
+          <p class="small">The tick marks each club's chance before your picks. The number on the right is its chance now, with the change in brackets.</p>
         </div>
       </div>
     </section>
@@ -256,40 +257,9 @@
       <datalist id="club-names"></datalist>
       <div class="h2h-try" id="h2h-try"></div>
       <p class="h2h" id="h2h" aria-live="polite" hidden></p>
-      <p class="count" id="ties-count"></p>
+      <p class="count"><span id="ties-count"></span> <button class="chip" id="ties-clear" type="button" hidden>Clear filters</button></p>
       <div class="ties" id="ties-list"></div>
       <button class="more" id="ties-more" type="button" hidden>Show more ties</button>
-    </section>
-
-    <section id="blind-spot" class="card">
-      <h2>Luck, or a blind spot? Real Madrid</h2>
-      <p class="sub">How many ties each club won, against how many the model expected it to win (clubs with at least 8 ties). Most clubs sit close to what the model expected. One doesn't.</p>
-      <div class="legend" id="clubs-legend"></div>
-      <div class="chart" id="clubs-chart" role="img" aria-label="Expected and actual ties won per club"></div>
-      <div class="note">
-        <p><b>Real Madrid went through <span data-fill="real-won"></span> ties when the model expected <span data-fill="real-expected"></span>.</b> If the model were right, that would happen about once in <span data-fill="real-odds"></span> tries. <span id="real-sel">That is for Real Madrid on its own. I noticed Real Madrid before testing them, so the fairer question is how often the most unusual of all <span data-fill="real-sel-clubs"></span> clubs with at least <span data-fill="real-sel-min"></span> ties would look this extreme if every tie followed the model. It would still happen only about once in <span data-fill="real-sel-odds"></span> tries.</span> The model rates Real Madrid accurately in La Liga, but in Champions League knockout matches they take about a third of a point a match more than expected.</p>
-        <p id="rm-lead">So part of Real Madrid's "luck" isn't luck. Either they lift their level for these matches, or something that matters here isn't visible in league results.</p>
-      </div>
-      <details class="rm nerds" id="rm" hidden>
-        <summary>Read the full analysis: two checks, then what I make of them</summary>
-        <h3>Is it just a lucky streak? Two checks</h3>
-        <div class="split">
-          <div>
-            <h4>Where the extra wins came from</h4>
-            <p class="small">Each tie Real Madrid played, sorted by how it ended. Hollow dot: how many the model expected. Solid dot: what happened.</p>
-            <div class="legend" id="rm-split-legend"></div>
-            <div class="chart" id="rm-split" role="img" aria-label="Real Madrid's ties by how they ended, against how many the model expected"></div>
-          </div>
-          <div>
-            <h4>Did it last?</h4>
-            <p class="small">The same count for each half of the 14 seasons. A lucky run fades, while a real edge carries on. Hollow dot: how many ties the model expected Real Madrid to win. Solid dot: how many they won.</p>
-            <div class="legend" id="rm-last-legend"></div>
-            <div class="chart" id="rm-last" role="img" aria-label="Real Madrid's ties won in the first seven seasons and in the last seven, against how many the model expected"></div>
-            <p class="small" id="rm-last-note"></p>
-          </div>
-        </div>
-        <div class="note" id="rm-verdict"></div>
-      </details>
     </section>
 
     <section id="honest" class="card">
@@ -324,6 +294,38 @@
       </div>
     </section>
 
+    <section id="forecast" class="card" hidden>
+      <h2 id="fc-title">Who'll win this season?</h2>
+      <p class="sub" id="fc-sub"></p>
+      <div class="fc-scroll">
+        <table class="table fc" id="fc-table">
+          <caption class="sr">Each club's chance of reaching each stage of the Champions League, from the simulated seasons. Use the headings to sort.</caption>
+          <thead><tr id="fc-head"></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <button class="more" id="fc-more" type="button"></button>
+      <p class="swing" id="fc-text"></p>
+      <p class="small" id="fc-new" hidden></p>
+      <div class="fc-history" id="fc-history" hidden>
+        <h3>How the title odds have moved</h3>
+        <p class="swing" id="fc-history-note"></p>
+      </div>
+      <details class="nerds" id="fc-how">
+        <summary>How this is worked out</summary>
+        <ul class="fc-how" id="fc-how-list"></ul>
+      </details>
+    </section>
+
+    <section id="matters" class="card" hidden>
+      <h2>The matches that matter most</h2>
+      <p class="sub" id="mm-sub"></p>
+      <div class="filters"><label>Show me <select id="mm-pick"></select></label></div>
+      <p class="swing" id="mm-lead" aria-live="polite"></p>
+      <div class="mm-grid" id="mm-grid"></div>
+      <p class="small" id="mm-note"></p>
+    </section>
+
     <section id="live" class="card" hidden>
       <h2>Live: the model's league predictions</h2>
       <p class="sub" id="live-sub"></p>
@@ -344,6 +346,12 @@
       </div>
     </section>
 
+    <section class="closing" aria-labelledby="closing-h">
+      <h2 id="closing-h">So, how much is luck?</h2>
+      <p class="lede"><b id="closing-luck"></b>The typical champion had only a <span data-fill="median-run"></span> chance of winning every tie on its way to the trophy. The one club that keeps beating its odds is Real Madrid, who went through <span data-fill="real-won"></span> ties when the model expected <span data-fill="real-expected"></span>.</p>
+      <p><a class="more" href="#butterfly">Change a result and see for yourself</a></p>
+    </section>
+
     <footer class="foot">
       <p>Data: league results and closing odds from football-data.co.uk; Champions League results from openfootball (public domain); this season's league-phase fixtures and results from <a href="https://en.wikipedia.org/wiki/UEFA_Champions_League" rel="noopener">Wikipedia</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>). Models: a goals model (<span class="term" tabindex="0" data-term="dixon-coles">Dixon–Coles</span>) and a simpler rating system (<span class="term" tabindex="0" data-term="elo">Elo</span>), each only ever shown matches played before the one it predicts. Built <span data-fill="built"></span>.</p>
     </footer>
@@ -351,7 +359,8 @@
 
   <a class="to-top" id="to-top" href="#top" hidden>↑ Top</a>
   <div class="tip" id="tip" aria-hidden="true"></div>
+  <div class="sr" id="chart-say" aria-live="polite"></div>
   <script src="motion.js?v=12"></script>
-  <script src="app.js?v=62"></script>
+  <script src="app.js?v=65"></script>
 </body>
 </html>

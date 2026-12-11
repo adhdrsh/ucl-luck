@@ -49,7 +49,7 @@ TRANSFERMARKT_FILES = ["competitions", "games", "game_lineups", "player_valuatio
 
 # Wikipedia asks API users to say who they are.
 WIKIPEDIA = "https://en.wikipedia.org/w/api.php"
-WIKIPEDIA_HEADERS = {"User-Agent": "ucl-luck/1.0 (https://github.com/kgadharsh/ucl-luck)"}
+WIKIPEDIA_HEADERS = {"User-Agent": "ucl-luck/1.0 (https://github.com/adhdrsh/ucl-luck)"}
 
 
 def seasons():

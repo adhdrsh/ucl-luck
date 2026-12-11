@@ -68,12 +68,58 @@ window.addEventListener("blur", hideTip);
 // Mouse: the tooltip follows the pointer. Touch sends no pointermove for a tap and leaves as
 // soon as the finger lifts, so a tap shows the tooltip and it stays until the next tap or scroll.
 // `html` can be a function, for tooltips whose text depends on the moment they are shown.
+const tipText = new WeakMap();
 function hover(node, html, onPick) {
   const text = () => (typeof html === "function" ? html() : html);
   node.addEventListener("pointermove", (e) => { if (e.pointerType !== "touch") showTip(text(), e); });
   node.addEventListener("pointerleave", (e) => { if (e.pointerType !== "touch") hideTip(); });
   node.addEventListener("pointerdown", (e) => { if (e.pointerType === "touch") showTip(text(), e); });
   if (onPick) node.addEventListener("click", onPick);
+  tipText.set(node, { text, onPick });
+  node.classList.add("has-tip");
+}
+
+// Keyboard: each chart is one Tab stop, and the arrow keys walk its marks, showing the same
+// tooltip a mouse would and reading it out. (One stop per chart, not one per bar: the season
+// strip alone has over 200.)
+function setupChartKeys() {
+  const say = document.getElementById("chart-say");
+  document.querySelectorAll('.chart[role="img"]').forEach((box) => {
+    box.tabIndex = 0;
+    box.setAttribute("aria-label", `${box.getAttribute("aria-label")}. Use the arrow keys to read each value.`);
+    let at = -1;
+    const marks = () => [...box.querySelectorAll(".has-tip")];
+    const show = (i, hint) => {
+      const list = marks();
+      if (!list.length) return;
+      at = Math.max(0, Math.min(list.length - 1, i));
+      const node = list[at], html = tipText.get(node).text();
+      say.textContent = html.replace(/<br>/g, ". ").replace(/<[^>]+>/g, "");
+      node.scrollIntoView({ block: "nearest", inline: "nearest", behavior: "instant" });
+      // Scrolling hides tooltips, so wait until the mark has stopped moving before showing this one.
+      let lastTop = null, frames = 0;
+      const settle = () => {
+        if (document.activeElement !== box || list[at] !== node || ++frames > 300) return;
+        const r = node.getBoundingClientRect();
+        if (r.top !== lastTop) { lastTop = r.top; requestAnimationFrame(settle); return; }
+        showTip(html + (hint ? "<br><i>← → for the next one</i>" : ""), { clientX: r.left + r.width / 2, clientY: r.top + r.height / 2 }, box);
+      };
+      requestAnimationFrame(settle);
+    };
+    box.addEventListener("focus", () => { if (box.matches(":focus-visible")) show(0, true); });
+    box.addEventListener("blur", () => { at = -1; if (tipOwner === box) hideTip(); });
+    box.addEventListener("keydown", (e) => {
+      const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+      if (step) { e.preventDefault(); show(at + step); }
+      else if (e.key === "Home") { e.preventDefault(); show(0); }
+      else if (e.key === "End") { e.preventDefault(); show(Infinity); }
+      else if (e.key === "Escape") hideTip();
+      else if ((e.key === "Enter" || e.key === " ") && at >= 0) {
+        const node = marks()[at];
+        if (node && tipText.get(node).onPick) { e.preventDefault(); node.dispatchEvent(new MouseEvent("click", { bubbles: true })); }
+      }
+    });
+  });
 }
 document.addEventListener("pointerdown", (e) => { if (e.pointerType === "touch" && !e.target.closest(".chart, .term")) hideTip(); });
 
@@ -665,6 +711,7 @@ function fillAnswer(data) {
     `<b>The short answer: about ${whole(l.luck)} of a knockout tie is luck.</b> Pick the favourite every time and you are right ${whole(l.favourite_won)} of the time. ` +
     `A coin flip gets 50% and a perfect forecast 100%, so knowing the teams takes you ${whole(1 - l.luck)} of the way and the rest is luck, plus anything the model can't see, like injuries. ` +
     `With ${l.ties} ties it could be anywhere from ${whole(l.low)} to ${whole(l.high)}.`;
+  document.getElementById("closing-luck").textContent = `About ${whole(l.luck)} of a knockout tie. `;
 }
 
 // How often the model's favourite went through, round by round: a strip, since the point is just that it falls.
@@ -717,8 +764,8 @@ function drawCalibration(data) {
   const across = Math.max(box.clientWidth, 280);
   const { root, width, height } = canvas(box, gapView ? Math.round(Math.min(across * 0.72, 360)) : Math.min(across, 460));
   const m = { l: 52, r: gapView ? 58 : 14, t: 14, b: 42 }; // room on the right for the "Honest" label
-  const colors = { "Dixon–Coles": css("--s1"), "Elo": css("--s3"), "Bookmakers": css("--s2") };
-  const dashed = { "Elo": "5 3" }; // so Elo never reads as the reference line
+  const colors = { "Dixon–Coles": css("--s1"), "Elo": css("--s3"), "Bookmakers": css("--ink-2") }; // red is kept for underdogs and luck
+  const dashed = { "Elo": "5 3", "Bookmakers": "2 3" }; // only the model itself is a solid line
   const x = (v) => m.l + v * (width - m.l - m.r);
   const all = data.calibration.flatMap((s) => s.points);
   const span = gapView ? Math.min(0.2, Math.ceil(Math.max(...all.map((p) => Math.abs(p.actual - p.predicted) + p.error)) * 20) / 20) : 1;
@@ -770,7 +817,7 @@ function drawCalibration(data) {
       const hit = svg("circle", { cx: px, cy: y(clamp(v)), r: 12, class: "hit" }, root);
       const gap = Math.round((p.actual - p.predicted) * 1000) / 10;
       hover(hit, `<b>${MODEL_NAMES[series.name] || series.name}</b><br>Said ${pct(p.predicted)} on average<br>Home team won ${pct(p.actual)}, give or take ${pct(p.error)}<br>` +
-        `${gap === 0 ? "Exactly honest" : `${Math.abs(gap)} points ${gap > 0 ? "more" : "less"} often than predicted`}<br>${p.n.toLocaleString("en-GB")} matches`);
+        `${gap === 0 ? "Exactly honest" : `${Math.abs(gap)} percentage points ${gap > 0 ? "more" : "less"} often than predicted`}<br>${p.n.toLocaleString("en-GB")} matches`);
     });
   });
 
@@ -888,6 +935,11 @@ function setupTies(data) {
   const PAGE = 30;
   let shown = PAGE;
   more.addEventListener("click", () => { shown += PAGE; render(true); });
+  const clear = document.getElementById("ties-clear");
+  clear.addEventListener("click", () => {
+    filterTies({ season: "", round: "", club: "", against: "", upsets: false });
+    club.focus({ preventScroll: true }); // the button hides itself, so focus needs somewhere to go
+  });
 
   // Suggestions while typing a club, and the pairings that have met most often, one click each.
   const names = [...new Set(data.ties.flatMap((t) => [clean(t.team_a), clean(t.team_b)]))].sort((x, y) => x.localeCompare(y));
@@ -915,6 +967,7 @@ function setupTies(data) {
     note.hidden = !summary;
     note.innerHTML = summary;
     document.getElementById("ties-count").textContent = `${rows.length} tie${rows.length === 1 ? "" : "s"}`;
+    clear.hidden = !(seasonSelect.value || roundSelect.value || club.value.trim() || against.value.trim() || upsets.checked);
     more.hidden = rows.length <= shown;
     more.textContent = `Show more ties (${rows.length - shown} left)`;
     document.getElementById("ties-list").innerHTML = rows.slice(0, shown).map((t) => {
@@ -931,7 +984,7 @@ function setupTies(data) {
         <div class="team-b ${t.winner === t.team_b ? "through" : ""}">${clean(t.team_b)}</div>
         <div class="tie-score">${scoreLine(t)}</div>
       </div>`;
-    }).join("") || `<p class="small">No ties match these filters.</p>`;
+    }).join("") || `<p class="small">No ties match these filters. Clear them to see every tie again.</p>`;
   }
   [seasonSelect, roundSelect, upsets].forEach((n) => n.addEventListener("change", () => render()));
   [club, against].forEach((n) => n.addEventListener("input", () => render()));
@@ -1113,7 +1166,7 @@ function setupButterfly(data) {
       const w = Math.max(x(after) - x(0), after > 0 ? 2 : 0);
       if (w > 0) svg("rect", { x: x(0), y: cy - 7, width: w, height: 14, fill: color, class: "grow-x", style: `--d:${i * 30}ms` }, root);
       svg("line", { x1: x(before), x2: x(before), y1: cy - 9, y2: cy + 9, stroke: css("--ink-2"), "stroke-width": 2 }, root);
-      const label = Math.abs(delta) >= 0.005 ? `${delta > 0 ? "+" : "−"}${Math.round(Math.abs(delta) * 100)} ${Math.round(Math.abs(delta) * 100) === 1 ? "pt" : "pts"} = ${pct(after)}` : pct(after);
+      const label = Math.abs(delta) >= 0.005 ? `${pct(after)} (${delta > 0 ? "+" : "−"}${Math.round(Math.abs(delta) * 100)})` : pct(after);
       svg("text", { x: width - 4, y: cy + 4, "text-anchor": "end", class: Math.abs(delta) >= 0.005 ? "label-strong" : "" }, root).textContent = label;
       const hit = svg("rect", { x: 0, y: cy - rowH / 2, width, height: rowH, class: "hit" }, root);
       hover(hit, `<b>${clean(team)}</b><br>Before your picks: ${pct(before, 1)}<br>Now: ${pct(after, 1)}`);
@@ -1122,7 +1175,7 @@ function setupButterfly(data) {
       .sort((a, b) => Math.abs(now[b] - baseline[b]) - Math.abs(now[a] - baseline[a]));
     const swing = document.getElementById("bf-swing");
     if (!moved.length) {
-      swing.innerHTML = "Pick a winner in any tie to see the knock-on effects. The tick marks each club's chance before your picks; the number on the right is how many percentage points (pts) that chance moved.";
+      swing.innerHTML = "Pick a winner in any tie to see what it does to every club's chance of the trophy.";
     } else {
       const t = moved[0];
       const others = moved.length - 1;
@@ -1569,7 +1622,7 @@ function fillMatches(data) {
       `<div class="mm-bar"><span>${label}</span><span class="mm-track" role="img" aria-label="${label}: ${chance(entry.top8[i])}"><span style="width:${entry.top8[i] * 100}%"></span></span><b>${chance(entry.top8[i])}</b></div>`).join("");
     return `<div class="mm-card"><p class="mm-title">${clean(m.home)} v ${clean(m.away)}</p><p class="small">${when(m.date)}</p>` +
       `<p>Chance of finishing in the top eight for <b>${clean(club)}</b> if they…</p>${bars}` +
-      `<p class="small">Now: ${chance(base[club])}. A win against a loss here is worth <b>${Math.round(entry.swing * 100)} points</b>.</p></div>`;
+      `<p class="small">Now: ${chance(base[club])}. The gap between a win and a loss: <b>${Math.round(entry.swing * 100)} percentage points</b>.</p></div>`;
   };
   const show = () => {
     const grid = document.getElementById("mm-grid"), lead = document.getElementById("mm-lead");
@@ -1713,6 +1766,8 @@ function setupToTop() {
   const edge = () => nav.classList.toggle("at-end", nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 2);
   nav.addEventListener("scroll", edge, { passive: true });
   addEventListener("resize", edge);
+  // Links for this season's sections appear once the data is in, which can make the list overflow.
+  new MutationObserver(edge).observe(nav, { attributes: true, subtree: true, attributeFilter: ["hidden"] });
   edge();
   button.addEventListener("click", (e) => {
     e.preventDefault();
@@ -1740,6 +1795,7 @@ function start(data) {
   fillMatches(data);
   fillForecastHistory(data);
   setupGlossary();
+  setupChartKeys();
   fillRealMadrid(data);
   fillAnswer(data);
   fillRounds(data);
@@ -1796,5 +1852,5 @@ fetch("data.json", { cache: "no-cache" })
   })
   .then(start, (error) => problem(location.protocol === "file:"
     ? "Couldn't load data.json. Open this page through a web server (for example <code>python3 -m http.server</code> in the site folder), not as a file."
-    : `Couldn't load data.json (${error.message}). Create it with <code>python src/export_site.py</code>.`, error))
+    : `The numbers didn't load, so the charts are empty. Try reloading the page. <span class="small">(${error.message})</span>`, error))
   .catch((error) => problem("Something went wrong while drawing this page. Try reloading; if it keeps happening, data.json may have changed shape.", error));
