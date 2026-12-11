@@ -1,11 +1,11 @@
 {
  "season": "2026-27",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-11",
  "simulations": 100000,
  "seed": 2026,
  "matches": 144,
- "played": 99,
- "left": 45,
+ "played": 108,
+ "left": 36,
  "last_match": "2027-01-27",
  "phase": "league",
  "new_clubs": [
@@ -17,30 +17,16 @@
   {
    "club": "Arsenal",
    "country": "ENG",
-   "played": 5,
-   "points": 11,
-   "goal_difference": 5,
-   "top8": 0.908,
-   "top24": 1.0,
-   "last16": 0.98829,
-   "quarter": 0.79774,
-   "semi": 0.56809,
-   "final": 0.38845,
-   "win": 0.24011
-  },
-  {
-   "club": "Barcelona",
-   "country": "ESP",
    "played": 6,
-   "points": 15,
-   "goal_difference": 12,
-   "top8": 0.98386,
+   "points": 11,
+   "goal_difference": 3,
+   "top8": 0.75502,
    "top24": 1.0,
-   "last16": 0.9979,
-   "quarter": 0.78121,
-   "semi": 0.51404,
-   "final": 0.29976,
-   "win": 0.15923
+   "last16": 0.96454,
+   "quarter": 0.75145,
+   "semi": 0.51294,
+   "final": 0.33988,
+   "win": 0.20147
   },
   {
    "club": "Paris SG",
@@ -48,27 +34,41 @@
    "played": 6,
    "points": 14,
    "goal_difference": 15,
-   "top8": 0.96881,
+   "top8": 0.98269,
    "top24": 1.0,
-   "last16": 0.99518,
-   "quarter": 0.76748,
-   "semi": 0.49783,
-   "final": 0.29117,
-   "win": 0.15542
+   "last16": 0.9975,
+   "quarter": 0.77231,
+   "semi": 0.51793,
+   "final": 0.30909,
+   "win": 0.17104
+  },
+  {
+   "club": "Barcelona",
+   "country": "ESP",
+   "played": 6,
+   "points": 15,
+   "goal_difference": 12,
+   "top8": 0.99577,
+   "top24": 1.0,
+   "last16": 0.99958,
+   "quarter": 0.77276,
+   "semi": 0.52075,
+   "final": 0.308,
+   "win": 0.16814
   },
   {
    "club": "Real Madrid",
    "country": "ESP",
-   "played": 5,
-   "points": 15,
-   "goal_difference": 10,
-   "top8": 0.99825,
+   "played": 6,
+   "points": 18,
+   "goal_difference": 12,
+   "top8": 1.0,
    "top24": 1.0,
-   "last16": 0.9998,
-   "quarter": 0.7205,
-   "semi": 0.43792,
-   "final": 0.22402,
-   "win": 0.10858
+   "last16": 1.0,
+   "quarter": 0.71328,
+   "semi": 0.44241,
+   "final": 0.23958,
+   "win": 0.11899
   },
   {
    "club": "Bayern Munich",
@@ -76,13 +76,13 @@
    "played": 6,
    "points": 8,
    "goal_difference": 4,
-   "top8": 0.05732,
-   "top24": 0.93424,
-   "last16": 0.77098,
-   "quarter": 0.44191,
-   "semi": 0.25825,
-   "final": 0.1393,
-   "win": 0.07066
+   "top8": 0.10481,
+   "top24": 0.92287,
+   "last16": 0.76204,
+   "quarter": 0.44335,
+   "semi": 0.25635,
+   "final": 0.14253,
+   "win": 0.07341
   },
   {
    "club": "Man City",
@@ -90,83 +90,83 @@
    "played": 6,
    "points": 10,
    "goal_difference": 4,
-   "top8": 0.33703,
-   "top24": 0.99942,
-   "last16": 0.85073,
-   "quarter": 0.50359,
-   "semi": 0.25915,
-   "final": 0.12778,
-   "win": 0.05987
+   "top8": 0.3562,
+   "top24": 0.99904,
+   "last16": 0.84673,
+   "quarter": 0.51004,
+   "semi": 0.26518,
+   "final": 0.13119,
+   "win": 0.06167
   },
   {
    "club": "Liverpool",
    "country": "ENG",
-   "played": 5,
+   "played": 6,
    "points": 12,
-   "goal_difference": 7,
-   "top8": 0.89471,
+   "goal_difference": 6,
+   "top8": 0.69463,
    "top24": 1.0,
-   "last16": 0.97379,
-   "quarter": 0.62298,
-   "semi": 0.29669,
-   "final": 0.12886,
-   "win": 0.05556
+   "last16": 0.91536,
+   "quarter": 0.5378,
+   "semi": 0.24291,
+   "final": 0.1035,
+   "win": 0.04401
   },
   {
    "club": "Inter",
    "country": "ITA",
-   "played": 5,
+   "played": 6,
    "points": 9,
-   "goal_difference": 4,
-   "top8": 0.52029,
-   "top24": 0.99844,
-   "last16": 0.87471,
-   "quarter": 0.50931,
-   "semi": 0.2337,
-   "final": 0.10159,
-   "win": 0.04318
+   "goal_difference": 3,
+   "top8": 0.39253,
+   "top24": 0.99673,
+   "last16": 0.8287,
+   "quarter": 0.44476,
+   "semi": 0.20747,
+   "final": 0.09115,
+   "win": 0.03957
   },
   {
    "club": "Como",
    "country": "ITA",
-   "played": 5,
-   "points": 12,
+   "played": 6,
+   "points": 13,
    "goal_difference": 14,
-   "top8": 0.66989,
+   "top8": 0.62238,
    "top24": 1.0,
-   "last16": 0.89647,
-   "quarter": 0.4961,
-   "semi": 0.20212,
-   "final": 0.07739,
-   "win": 0.03043
+   "last16": 0.887,
+   "quarter": 0.49017,
+   "semi": 0.20598,
+   "final": 0.08111,
+   "win": 0.03262
   },
   {
    "club": "Dortmund",
    "country": "GER",
-   "played": 5,
-   "points": 10,
-   "goal_difference": 2,
-   "top8": 0.49262,
-   "top24": 0.99785,
-   "last16": 0.81903,
-   "quarter": 0.38907,
-   "semi": 0.14075,
-   "final": 0.04788,
-   "win": 0.01724
+   "played": 6,
+   "points": 13,
+   "goal_difference": 3,
+   "top8": 0.86456,
+   "top24": 1.0,
+   "last16": 0.95269,
+   "quarter": 0.51329,
+   "semi": 0.19908,
+   "final": 0.06929,
+   "win": 0.02572
   },
   {
    "club": "Ath Madrid",
    "country": "ESP",
-   "played": 5,
-   "points": 7,
+   "played": 6,
+   "points": 8,
    "goal_difference": 1,
-   "top8": 0.15906,
-   "top24": 0.9403,
-   "last16": 0.66403,
-   "quarter": 0.28256,
-   "semi": 0.11047,
-   "final": 0.03981,
-   "win": 0.01512
+   "top8": 0.03771,
+   "top24": 0.91294,
+   "last16": 0.59398,
+   "quarter": 0.23848,
+   "semi": 0.09718,
+   "final": 0.03685,
+   "win": 0.01426
   },
   {
    "club": "Roma",
@@ -175,12 +175,12 @@
    "points": 6,
    "goal_difference": 2,
    "top8": 0.0,
-   "top24": 0.71391,
-   "last16": 0.43859,
-   "quarter": 0.17643,
-   "semi": 0.07933,
-   "final": 0.03169,
-   "win": 0.01298
+   "top24": 0.688,
+   "last16": 0.41406,
+   "quarter": 0.16924,
+   "semi": 0.07673,
+   "final": 0.03076,
+   "win": 0.01252
   },
   {
    "club": "Aston Villa",
@@ -188,13 +188,13 @@
    "played": 6,
    "points": 10,
    "goal_difference": 5,
-   "top8": 0.26612,
-   "top24": 0.99924,
-   "last16": 0.71345,
-   "quarter": 0.28749,
-   "semi": 0.09628,
-   "final": 0.03056,
-   "win": 0.01067
+   "top8": 0.28496,
+   "top24": 0.99934,
+   "last16": 0.70971,
+   "quarter": 0.29502,
+   "semi": 0.09938,
+   "final": 0.02996,
+   "win": 0.01043
   },
   {
    "club": "Sporting CP",
@@ -202,27 +202,55 @@
    "played": 6,
    "points": 11,
    "goal_difference": 4,
-   "top8": 0.11565,
-   "top24": 0.99996,
-   "last16": 0.61706,
-   "quarter": 0.21007,
-   "semi": 0.07044,
-   "final": 0.02133,
-   "win": 0.00716
+   "top8": 0.14505,
+   "top24": 0.99997,
+   "last16": 0.61389,
+   "quarter": 0.217,
+   "semi": 0.07417,
+   "final": 0.02223,
+   "win": 0.00755
   },
   {
    "club": "Betis",
    "country": "ESP",
-   "played": 5,
-   "points": 12,
+   "played": 6,
+   "points": 13,
    "goal_difference": 4,
-   "top8": 0.3538,
+   "top8": 0.3309,
    "top24": 1.0,
-   "last16": 0.68552,
-   "quarter": 0.22459,
-   "semi": 0.05486,
-   "final": 0.01277,
-   "win": 0.00361
+   "last16": 0.67544,
+   "quarter": 0.22392,
+   "semi": 0.06023,
+   "final": 0.01473,
+   "win": 0.00447
+  },
+  {
+   "club": "Lille",
+   "country": "FRA",
+   "played": 6,
+   "points": 7,
+   "goal_difference": -4,
+   "top8": 3e-05,
+   "top24": 0.8047,
+   "last16": 0.35574,
+   "quarter": 0.10871,
+   "semi": 0.03345,
+   "final": 0.00873,
+   "win": 0.00292
+  },
+  {
+   "club": "FC Porto (POR)",
+   "country": "POR",
+   "played": 6,
+   "points": 9,
+   "goal_difference": 1,
+   "top8": 0.18625,
+   "top24": 0.95,
+   "last16": 0.53323,
+   "quarter": 0.15138,
+   "semi": 0.03645,
+   "final": 0.00829,
+   "win": 0.00218
   },
   {
    "club": "Napoli",
@@ -230,27 +258,13 @@
    "played": 6,
    "points": 7,
    "goal_difference": -4,
-   "top8": 6e-05,
-   "top24": 0.78366,
-   "last16": 0.34849,
-   "quarter": 0.0892,
-   "semi": 0.02462,
-   "final": 0.0057,
-   "win": 0.00178
-  },
-  {
-   "club": "Man United",
-   "country": "ENG",
-   "played": 6,
-   "points": 8,
-   "goal_difference": 0,
-   "top8": 0.00385,
-   "top24": 0.60608,
-   "last16": 0.29285,
-   "quarter": 0.07705,
-   "semi": 0.0218,
-   "final": 0.00576,
-   "win": 0.00175
+   "top8": 3e-05,
+   "top24": 0.77258,
+   "last16": 0.33721,
+   "quarter": 0.08911,
+   "semi": 0.02552,
+   "final": 0.00647,
+   "win": 0.00194
   },
   {
    "club": "Villarreal",
@@ -258,13 +272,27 @@
    "played": 6,
    "points": 9,
    "goal_difference": -3,
-   "top8": 0.05455,
-   "top24": 0.86722,
-   "last16": 0.43576,
-   "quarter": 0.1073,
-   "semi": 0.02667,
-   "final": 0.00555,
-   "win": 0.00139
+   "top8": 0.08724,
+   "top24": 0.85776,
+   "last16": 0.44171,
+   "quarter": 0.11537,
+   "semi": 0.02839,
+   "final": 0.0068,
+   "win": 0.00186
+  },
+  {
+   "club": "Man United",
+   "country": "ENG",
+   "played": 6,
+   "points": 8,
+   "goal_difference": 0,
+   "top8": 0.00859,
+   "top24": 0.58144,
+   "last16": 0.27229,
+   "quarter": 0.07282,
+   "semi": 0.0203,
+   "final": 0.00516,
+   "win": 0.00154
   },
   {
    "club": "RB Leipzig",
@@ -272,41 +300,13 @@
    "played": 6,
    "points": 7,
    "goal_difference": -4,
-   "top8": 2e-05,
-   "top24": 0.77271,
-   "last16": 0.34611,
-   "quarter": 0.08305,
-   "semi": 0.02224,
-   "final": 0.00499,
-   "win": 0.00134
-  },
-  {
-   "club": "Lille",
-   "country": "FRA",
-   "played": 5,
-   "points": 4,
-   "goal_difference": -5,
-   "top8": 0.0,
-   "top24": 0.38461,
-   "last16": 0.16434,
-   "quarter": 0.04531,
-   "semi": 0.01242,
-   "final": 0.00321,
-   "win": 0.00105
-  },
-  {
-   "club": "Stuttgart",
-   "country": "GER",
-   "played": 5,
-   "points": 7,
-   "goal_difference": 1,
-   "top8": 0.06609,
-   "top24": 0.82373,
-   "last16": 0.39038,
-   "quarter": 0.09121,
-   "semi": 0.01972,
-   "final": 0.00372,
-   "win": 0.00099
+   "top8": 5e-05,
+   "top24": 0.73394,
+   "last16": 0.31921,
+   "quarter": 0.08187,
+   "semi": 0.023,
+   "final": 0.00534,
+   "win": 0.00152
   },
   {
    "club": "Club Brugge KV (BEL)",
@@ -314,41 +314,27 @@
    "played": 6,
    "points": 9,
    "goal_difference": 0,
-   "top8": 0.05516,
-   "top24": 0.86861,
-   "last16": 0.39531,
-   "quarter": 0.08359,
-   "semi": 0.01746,
-   "final": 0.00327,
-   "win": 0.00078
+   "top8": 0.09297,
+   "top24": 0.8738,
+   "last16": 0.41286,
+   "quarter": 0.09367,
+   "semi": 0.01918,
+   "final": 0.00365,
+   "win": 0.00095
   },
   {
-   "club": "FK Bodø/Glimt (NOR)",
-   "country": "NOR",
-   "played": 5,
+   "club": "Stuttgart",
+   "country": "GER",
+   "played": 6,
    "points": 7,
-   "goal_difference": -4,
-   "top8": 0.01959,
-   "top24": 0.58962,
-   "last16": 0.22755,
-   "quarter": 0.04587,
-   "semi": 0.0091,
-   "final": 0.00168,
-   "win": 0.00035
-  },
-  {
-   "club": "FC Porto (POR)",
-   "country": "POR",
-   "played": 5,
-   "points": 6,
    "goal_difference": 0,
-   "top8": 0.01383,
-   "top24": 0.61094,
-   "last16": 0.22195,
-   "quarter": 0.04265,
-   "semi": 0.00831,
-   "final": 0.00136,
-   "win": 0.0003
+   "top8": 0.00013,
+   "top24": 0.64842,
+   "last16": 0.24578,
+   "quarter": 0.05479,
+   "semi": 0.01267,
+   "final": 0.00259,
+   "win": 0.00056
   },
   {
    "club": "Galatasaray",
@@ -356,13 +342,55 @@
    "played": 6,
    "points": 10,
    "goal_difference": 0,
-   "top8": 0.03968,
-   "top24": 0.96572,
-   "last16": 0.36361,
-   "quarter": 0.05758,
-   "semi": 0.00954,
-   "final": 0.00147,
-   "win": 0.00027
+   "top8": 0.04356,
+   "top24": 0.95935,
+   "last16": 0.35004,
+   "quarter": 0.05833,
+   "semi": 0.01052,
+   "final": 0.00158,
+   "win": 0.00033
+  },
+  {
+   "club": "Lens",
+   "country": "FRA",
+   "played": 6,
+   "points": 6,
+   "goal_difference": -10,
+   "top8": 0.0,
+   "top24": 0.07094,
+   "last16": 0.02527,
+   "quarter": 0.00585,
+   "semi": 0.00131,
+   "final": 0.00028,
+   "win": 9e-05
+  },
+  {
+   "club": "FK Bodø/Glimt (NOR)",
+   "country": "NOR",
+   "played": 6,
+   "points": 7,
+   "goal_difference": -8,
+   "top8": 0.0,
+   "top24": 0.28655,
+   "last16": 0.08063,
+   "quarter": 0.01331,
+   "semi": 0.00228,
+   "final": 0.0004,
+   "win": 8e-05
+  },
+  {
+   "club": "PSV",
+   "country": "NED",
+   "played": 6,
+   "points": 5,
+   "goal_difference": -5,
+   "top8": 0.0,
+   "top24": 0.17511,
+   "last16": 0.05509,
+   "quarter": 0.01011,
+   "semi": 0.00177,
+   "final": 0.00029,
+   "win": 6e-05
   },
   {
    "club": "Viking (NOR)",
@@ -370,82 +398,54 @@
    "played": 6,
    "points": 7,
    "goal_difference": -2,
-   "top8": 1e-05,
-   "top24": 0.54239,
-   "last16": 0.14389,
-   "quarter": 0.01987,
-   "semi": 0.00268,
-   "final": 0.00037,
-   "win": 7e-05
-  },
-  {
-   "club": "PSV",
-   "country": "NED",
-   "played": 5,
-   "points": 4,
-   "goal_difference": -5,
-   "top8": 1e-05,
-   "top24": 0.2316,
-   "last16": 0.06878,
-   "quarter": 0.01156,
-   "semi": 0.00181,
-   "final": 0.00019,
-   "win": 4e-05
-  },
-  {
-   "club": "LASK (AUT)",
-   "country": "AUT",
-   "played": 5,
-   "points": 6,
-   "goal_difference": 0,
-   "top8": 0.00535,
-   "top24": 0.50639,
-   "last16": 0.12017,
-   "quarter": 0.01305,
-   "semi": 0.00153,
-   "final": 0.00016,
-   "win": 4e-05
-  },
-  {
-   "club": "Lens",
-   "country": "FRA",
-   "played": 5,
-   "points": 3,
-   "goal_difference": -14,
-   "top8": 0.0,
-   "top24": 0.03535,
-   "last16": 0.0116,
-   "quarter": 0.0025,
-   "semi": 0.0005,
-   "final": 7e-05,
-   "win": 2e-05
-  },
-  {
-   "club": "Fenerbahçe (TUR)",
-   "country": "TUR",
-   "played": 5,
-   "points": 8,
-   "goal_difference": -4,
-   "top8": 0.01639,
-   "top24": 0.60285,
-   "last16": 0.1418,
-   "quarter": 0.01468,
-   "semi": 0.00134,
-   "final": 9e-05,
-   "win": 1e-05
+   "top8": 3e-05,
+   "top24": 0.52099,
+   "last16": 0.13126,
+   "quarter": 0.01888,
+   "semi": 0.00256,
+   "final": 0.00023,
+   "win": 6e-05
   },
   {
    "club": "Shakhtar Donetsk",
    "country": "UKR",
-   "played": 5,
-   "points": 4,
-   "goal_difference": -1,
-   "top8": 0.0,
-   "top24": 0.16959,
-   "last16": 0.03357,
-   "quarter": 0.00368,
-   "semi": 0.00028,
-   "final": 4e-05,
+   "played": 6,
+   "points": 7,
+   "goal_difference": 2,
+   "top8": 4e-05,
+   "top24": 0.32366,
+   "last16": 0.08229,
+   "quarter": 0.01303,
+   "semi": 0.00193,
+   "final": 0.00017,
+   "win": 3e-05
+  },
+  {
+   "club": "Fenerbahçe (TUR)",
+   "country": "TUR",
+   "played": 6,
+   "points": 9,
+   "goal_difference": -4,
+   "top8": 0.01385,
+   "top24": 0.56471,
+   "last16": 0.13311,
+   "quarter": 0.01317,
+   "semi": 0.00135,
+   "final": 0.00013,
+   "win": 1e-05
+  },
+  {
+   "club": "LASK (AUT)",
+   "country": "AUT",
+   "played": 6,
+   "points": 7,
+   "goal_difference": 0,
+   "top8": 2e-05,
+   "top24": 0.31094,
+   "last16": 0.05586,
+   "quarter": 0.00588,
+   "semi": 0.00058,
+   "final": 3e-05,
    "win": 0.0
   },
   {
@@ -455,10 +455,10 @@
    "points": 4,
    "goal_difference": -3,
    "top8": 0.0,
-   "top24": 0.03952,
-   "last16": 0.00604,
-   "quarter": 0.0006,
-   "semi": 6e-05,
+   "top24": 0.0315,
+   "last16": 0.00516,
+   "quarter": 0.00055,
+   "semi": 3e-05,
    "final": 1e-05,
    "win": 0.0
   },
@@ -469,10 +469,10 @@
    "points": 4,
    "goal_difference": -7,
    "top8": 0.0,
-   "top24": 0.01095,
-   "last16": 0.00149,
-   "quarter": 0.00013,
-   "semi": 0.0,
+   "top24": 0.01057,
+   "last16": 0.00127,
+   "quarter": 0.00016,
+   "semi": 1e-05,
    "final": 0.0,
    "win": 0.0
   },
@@ -483,10 +483,10 @@
    "points": 3,
    "goal_difference": -9,
    "top8": 0.0,
-   "top24": 0.00486,
-   "last16": 0.00078,
-   "quarter": 9e-05,
-   "semi": 0.0,
+   "top24": 0.00401,
+   "last16": 0.00077,
+   "quarter": 0.00014,
+   "semi": 1e-05,
    "final": 0.0,
    "win": 0.0
   },
@@ -497,7 +497,7 @@
    "points": 3,
    "goal_difference": -11,
    "top8": 0.0,
-   "top24": 0.00024,
+   "top24": 0.00014,
    "last16": 0.0,
    "quarter": 0.0,
    "semi": 0.0,
@@ -507,9 +507,9 @@
   {
    "club": "ŠK Slovan Bratislava (SVK)",
    "country": "SVK",
-   "played": 5,
+   "played": 6,
    "points": 0,
-   "goal_difference": -18,
+   "goal_difference": -21,
    "top8": 0.0,
    "top24": 0.0,
    "last16": 0.0,
@@ -522,103 +522,13 @@
  "leverage": {
   "matches": [
    {
-    "date": "2026-12-09",
-    "home": "Betis",
-    "away": "Como",
-    "shares": [
-     0.327,
-     0.2609,
-     0.4121
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "home": "ŠK Slovan Bratislava (SVK)",
-    "away": "Shakhtar Donetsk",
-    "shares": [
-     0.1513,
-     0.2717,
-     0.5771
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "home": "Arsenal",
-    "away": "Real Madrid",
-    "shares": [
-     0.525,
-     0.2599,
-     0.2152
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "home": "Dortmund",
-    "away": "Inter",
-    "shares": [
-     0.3799,
-     0.2493,
-     0.3708
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "home": "LASK (AUT)",
-    "away": "Fenerbahçe (TUR)",
-    "shares": [
-     0.5134,
-     0.2065,
-     0.2801
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "home": "Liverpool",
-    "away": "FC Porto (POR)",
-    "shares": [
-     0.6686,
-     0.1923,
-     0.1391
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "home": "PSV",
-    "away": "Ath Madrid",
-    "shares": [
-     0.2698,
-     0.2322,
-     0.498
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "home": "Lens",
-    "away": "FK Bodø/Glimt (NOR)",
-    "shares": [
-     0.4551,
-     0.2385,
-     0.3064
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "home": "Stuttgart",
-    "away": "Lille",
-    "shares": [
-     0.4059,
-     0.2671,
-     0.327
-    ]
-   },
-   {
     "date": "2027-01-19",
     "home": "FK Bodø/Glimt (NOR)",
     "away": "Ath Madrid",
     "shares": [
-     0.2961,
-     0.2457,
-     0.4582
+     0.257,
+     0.2373,
+     0.5057
     ]
    },
    {
@@ -626,9 +536,9 @@
     "home": "Galatasaray",
     "away": "Feyenoord",
     "shares": [
-     0.5748,
-     0.2061,
-     0.2191
+     0.5683,
+     0.2069,
+     0.2249
     ]
    },
    {
@@ -636,9 +546,9 @@
     "home": "AEK Athen (GRE)",
     "away": "Roma",
     "shares": [
-     0.1562,
-     0.1882,
-     0.6556
+     0.1552,
+     0.1913,
+     0.6535
     ]
    },
    {
@@ -646,9 +556,9 @@
     "home": "Aston Villa",
     "away": "Dortmund",
     "shares": [
-     0.4211,
-     0.2579,
-     0.321
+     0.4122,
+     0.2585,
+     0.3293
     ]
    },
    {
@@ -656,9 +566,9 @@
     "home": "Inter",
     "away": "Liverpool",
     "shares": [
-     0.4614,
-     0.233,
-     0.3056
+     0.4665,
+     0.2313,
+     0.3022
     ]
    },
    {
@@ -666,9 +576,9 @@
     "home": "FC Porto (POR)",
     "away": "Slavia Praha",
     "shares": [
-     0.5797,
-     0.2247,
-     0.1956
+     0.6307,
+     0.2091,
+     0.1601
     ]
    },
    {
@@ -676,9 +586,9 @@
     "home": "Lille",
     "away": "ŠK Slovan Bratislava (SVK)",
     "shares": [
-     0.8585,
-     0.1087,
-     0.0328
+     0.8854,
+     0.0912,
+     0.0234
     ]
    },
    {
@@ -686,9 +596,9 @@
     "home": "Real Madrid",
     "away": "LASK (AUT)",
     "shares": [
-     0.8236,
-     0.1094,
-     0.067
+     0.85,
+     0.0937,
+     0.0563
     ]
    },
    {
@@ -696,9 +606,9 @@
     "home": "Stuttgart",
     "away": "Club Brugge KV (BEL)",
     "shares": [
-     0.4771,
-     0.2158,
-     0.3071
+     0.4649,
+     0.2174,
+     0.3177
     ]
    },
    {
@@ -706,9 +616,9 @@
     "home": "Fenerbahçe (TUR)",
     "away": "Villarreal",
     "shares": [
-     0.2886,
-     0.2229,
-     0.4885
+     0.3007,
+     0.2234,
+     0.4759
     ]
    },
    {
@@ -716,9 +626,9 @@
     "home": "Sabah (AZE)",
     "away": "Napoli",
     "shares": [
-     0.1871,
-     0.2222,
-     0.5907
+     0.1891,
+     0.2221,
+     0.5888
     ]
    },
    {
@@ -726,9 +636,9 @@
     "home": "Como",
     "away": "Paris SG",
     "shares": [
-     0.3109,
-     0.2575,
-     0.4316
+     0.3098,
+     0.2584,
+     0.4318
     ]
    },
    {
@@ -736,9 +646,9 @@
     "home": "Man United",
     "away": "Bayern Munich",
     "shares": [
-     0.2563,
-     0.2027,
-     0.5411
+     0.2536,
+     0.2006,
+     0.5458
     ]
    },
    {
@@ -746,9 +656,9 @@
     "home": "RB Leipzig",
     "away": "Shakhtar Donetsk",
     "shares": [
-     0.6231,
-     0.223,
-     0.1539
+     0.5762,
+     0.2346,
+     0.1892
     ]
    },
    {
@@ -756,9 +666,9 @@
     "home": "Lens",
     "away": "Man City",
     "shares": [
-     0.2204,
-     0.2195,
-     0.5601
+     0.2406,
+     0.2244,
+     0.535
     ]
    },
    {
@@ -766,9 +676,9 @@
     "home": "Betis",
     "away": "Arsenal",
     "shares": [
-     0.1718,
-     0.246,
-     0.5822
+     0.1897,
+     0.2512,
+     0.5591
     ]
    },
    {
@@ -776,9 +686,9 @@
     "home": "Sporting CP",
     "away": "Barcelona",
     "shares": [
-     0.2646,
-     0.2245,
-     0.5109
+     0.258,
+     0.2252,
+     0.5169
     ]
    },
    {
@@ -786,9 +696,9 @@
     "home": "Viking (NOR)",
     "away": "PSV",
     "shares": [
-     0.4487,
-     0.2146,
-     0.3367
+     0.4321,
+     0.2186,
+     0.3493
     ]
    },
    {
@@ -796,9 +706,9 @@
     "home": "Arsenal",
     "away": "Sabah (AZE)",
     "shares": [
-     0.9116,
-     0.0682,
-     0.0203
+     0.9074,
+     0.0692,
+     0.0233
     ]
    },
    {
@@ -806,9 +716,9 @@
     "home": "Roma",
     "away": "Lille",
     "shares": [
-     0.5332,
-     0.26,
-     0.2068
+     0.5158,
+     0.2669,
+     0.2173
     ]
    },
    {
@@ -816,9 +726,9 @@
     "home": "Ath Madrid",
     "away": "Fenerbahçe (TUR)",
     "shares": [
-     0.7339,
-     0.1577,
-     0.1084
+     0.7197,
+     0.1654,
+     0.115
     ]
    },
    {
@@ -826,9 +736,9 @@
     "home": "Dortmund",
     "away": "AEK Athen (GRE)",
     "shares": [
-     0.7606,
-     0.1454,
-     0.094
+     0.76,
+     0.1468,
+     0.0931
     ]
    },
    {
@@ -836,9 +746,9 @@
     "home": "Club Brugge KV (BEL)",
     "away": "FK Bodø/Glimt (NOR)",
     "shares": [
-     0.4936,
-     0.2195,
-     0.2868
+     0.5427,
+     0.2095,
+     0.2478
     ]
    },
    {
@@ -846,9 +756,9 @@
     "home": "Bayern Munich",
     "away": "Betis",
     "shares": [
-     0.7111,
-     0.1593,
-     0.1296
+     0.7009,
+     0.1631,
+     0.136
     ]
    },
    {
@@ -856,9 +766,9 @@
     "home": "Barcelona",
     "away": "Como",
     "shares": [
-     0.6024,
-     0.1999,
-     0.1977
+     0.5956,
+     0.2034,
+     0.201
     ]
    },
    {
@@ -866,9 +776,9 @@
     "home": "Shakhtar Donetsk",
     "away": "Real Madrid",
     "shares": [
-     0.1242,
-     0.2155,
-     0.6604
+     0.1497,
+     0.2232,
+     0.6271
     ]
    },
    {
@@ -876,9 +786,9 @@
     "home": "Feyenoord",
     "away": "RB Leipzig",
     "shares": [
-     0.2703,
-     0.2226,
-     0.5071
+     0.2742,
+     0.22,
+     0.5059
     ]
    },
    {
@@ -886,9 +796,9 @@
     "home": "LASK (AUT)",
     "away": "FC Porto (POR)",
     "shares": [
-     0.3786,
-     0.2384,
-     0.383
+     0.3033,
+     0.2311,
+     0.4656
     ]
    },
    {
@@ -896,9 +806,9 @@
     "home": "Liverpool",
     "away": "Lens",
     "shares": [
-     0.672,
-     0.1823,
-     0.1457
+     0.6373,
+     0.1961,
+     0.1666
     ]
    },
    {
@@ -906,9 +816,9 @@
     "home": "Man City",
     "away": "Sporting CP",
     "shares": [
-     0.5766,
-     0.2318,
-     0.1916
+     0.5735,
+     0.2326,
+     0.1939
     ]
    },
    {
@@ -916,9 +826,9 @@
     "home": "Paris SG",
     "away": "Galatasaray",
     "shares": [
-     0.8012,
-     0.1212,
-     0.0776
+     0.8076,
+     0.1192,
+     0.0732
     ]
    },
    {
@@ -926,9 +836,9 @@
     "home": "PSV",
     "away": "Stuttgart",
     "shares": [
-     0.4044,
-     0.2308,
-     0.3648
+     0.4187,
+     0.2325,
+     0.3488
     ]
    },
    {
@@ -936,9 +846,9 @@
     "home": "Slavia Praha",
     "away": "Aston Villa",
     "shares": [
-     0.2038,
-     0.2228,
-     0.5734
+     0.2056,
+     0.2235,
+     0.5709
     ]
    },
    {
@@ -946,9 +856,9 @@
     "home": "Napoli",
     "away": "Viking (NOR)",
     "shares": [
-     0.5667,
-     0.2165,
-     0.2168
+     0.565,
+     0.2184,
+     0.2166
     ]
    },
    {
@@ -956,9 +866,9 @@
     "home": "Villarreal",
     "away": "Man United",
     "shares": [
-     0.4399,
-     0.2275,
-     0.3326
+     0.4464,
+     0.2283,
+     0.3254
     ]
    },
    {
@@ -966,16 +876,16 @@
     "home": "ŠK Slovan Bratislava (SVK)",
     "away": "Inter",
     "shares": [
-     0.0216,
-     0.0663,
-     0.9122
+     0.0161,
+     0.0546,
+     0.9293
     ]
    }
   ],
   "clubs": {
    "AEK Athen (GRE)": [
     {
-     "match": 11,
+     "match": 2,
      "top8": [
       0.0,
       0.0,
@@ -984,7 +894,7 @@
      "swing": 0.0
     },
     {
-     "match": 30,
+     "match": 21,
      "top8": [
       0.0,
       0.0,
@@ -995,319 +905,207 @@
    ],
    "Arsenal": [
     {
-     "match": 24,
+     "match": 15,
      "top8": [
-      0.9909,
-      0.8885,
-      0.655
+      0.9675,
+      0.7861,
+      0.0874
      ],
-     "swing": 0.3359
-    },
-    {
-     "match": 2,
-     "top8": [
-      0.9886,
-      0.8931,
-      0.7294
-     ],
-     "swing": 0.2592
-    },
-    {
-     "match": 27,
-     "top8": [
-      0.9301,
-      0.7218,
-      0.5383
-     ],
-     "swing": 0.2084
-    }
-   ],
-   "Aston Villa": [
-    {
-     "match": 12,
-     "top8": [
-      0.5934,
-      0.062,
-      0.0008
-     ],
-     "swing": 0.5926
-    },
-    {
-     "match": 41,
-     "top8": [
-      0.441,
-      0.058,
-      0.0016
-     ],
-     "swing": 0.4395
-    }
-   ],
-   "Ath Madrid": [
-    {
-     "match": 9,
-     "top8": [
-      0.3367,
-      0.0192,
-      0.0003
-     ],
-     "swing": 0.3363
-    },
-    {
-     "match": 6,
-     "top8": [
-      0.311,
-      0.0176,
-      0.0003
-     ],
-     "swing": 0.3107
-    },
-    {
-     "match": 29,
-     "top8": [
-      0.2147,
-      0.0095,
-      0.0001
-     ],
-     "swing": 0.2146
-    }
-   ],
-   "Barcelona": [
-    {
-     "match": 33,
-     "top8": [
-      1.0,
-      0.9991,
-      0.9193
-     ],
-     "swing": 0.0807
-    },
-    {
-     "match": 25,
-     "top8": [
-      1.0,
-      0.9996,
-      0.9393
-     ],
-     "swing": 0.0607
-    }
-   ],
-   "Bayern Munich": [
-    {
-     "match": 21,
-     "top8": [
-      0.1059,
-      0.0,
-      0.0
-     ],
-     "swing": 0.1059
-    },
-    {
-     "match": 32,
-     "top8": [
-      0.0806,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0806
-    }
-   ],
-   "Betis": [
-    {
-     "match": 0,
-     "top8": [
-      0.7165,
-      0.2687,
-      0.1199
-     ],
-     "swing": 0.5966
-    },
-    {
-     "match": 24,
-     "top8": [
-      0.7524,
-      0.3917,
-      0.2202
-     ],
-     "swing": 0.5322
-    },
-    {
-     "match": 32,
-     "top8": [
-      0.7468,
-      0.4434,
-      0.2621
-     ],
-     "swing": 0.4847
-    }
-   ],
-   "Club Brugge KV (BEL)": [
-    {
-     "match": 17,
-     "top8": [
-      0.1795,
-      0.0002,
-      0.0
-     ],
-     "swing": 0.1795
-    },
-    {
-     "match": 31,
-     "top8": [
-      0.1117,
-      0.0,
-      0.0
-     ],
-     "swing": 0.1117
-    }
-   ],
-   "Como": [
-    {
-     "match": 0,
-     "top8": [
-      0.9535,
-      0.5843,
-      0.3809
-     ],
-     "swing": 0.5726
-    },
-    {
-     "match": 20,
-     "top8": [
-      0.9408,
-      0.6468,
-      0.4885
-     ],
-     "swing": 0.4523
-    },
-    {
-     "match": 33,
-     "top8": [
-      0.9637,
-      0.6999,
-      0.5635
-     ],
-     "swing": 0.4003
-    }
-   ],
-   "Dortmund": [
-    {
-     "match": 3,
-     "top8": [
-      0.8167,
-      0.4129,
-      0.2141
-     ],
-     "swing": 0.6026
-    },
-    {
-     "match": 12,
-     "top8": [
-      0.8358,
-      0.4575,
-      0.2525
-     ],
-     "swing": 0.5833
-    },
-    {
-     "match": 30,
-     "top8": [
-      0.5856,
-      0.2423,
-      0.1277
-     ],
-     "swing": 0.4579
-    }
-   ],
-   "FC Porto (POR)": [
-    {
-     "match": 5,
-     "top8": [
-      0.0993,
-      0.0001,
-      0.0
-     ],
-     "swing": 0.0993
-    },
-    {
-     "match": 36,
-     "top8": [
-      0.0361,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0361
-    },
-    {
-     "match": 14,
-     "top8": [
-      0.0238,
-      0.0002,
-      0.0
-     ],
-     "swing": 0.0238
-    }
-   ],
-   "FK Bodø/Glimt (NOR)": [
-    {
-     "match": 31,
-     "top8": [
-      0.0674,
-      0.0012,
-      0.0
-     ],
-     "swing": 0.0674
-    },
-    {
-     "match": 9,
-     "top8": [
-      0.0655,
-      0.0007,
-      0.0
-     ],
-     "swing": 0.0655
-    },
-    {
-     "match": 7,
-     "top8": [
-      0.0634,
-      0.0007,
-      0.0
-     ],
-     "swing": 0.0634
-    }
-   ],
-   "Fenerbahçe (TUR)": [
-    {
-     "match": 29,
-     "top8": [
-      0.1155,
-      0.0227,
-      0.0004
-     ],
-     "swing": 0.1151
-    },
-    {
-     "match": 4,
-     "top8": [
-      0.0521,
-      0.0078,
-      0.0004
-     ],
-     "swing": 0.0517
+     "swing": 0.8802
     },
     {
      "match": 18,
      "top8": [
-      0.0501,
-      0.0083,
-      0.0002
+      0.7944,
+      0.4562,
+      0.1093
      ],
-     "swing": 0.0499
+     "swing": 0.3382
     }
    ],
-   "Feyenoord": [
+   "Aston Villa": [
     {
-     "match": 10,
+     "match": 3,
+     "top8": [
+      0.6203,
+      0.1107,
+      0.002
+     ],
+     "swing": 0.6183
+    },
+    {
+     "match": 32,
+     "top8": [
+      0.4638,
+      0.0881,
+      0.0024
+     ],
+     "swing": 0.4613
+    }
+   ],
+   "Ath Madrid": [
+    {
+     "match": 0,
+     "top8": [
+      0.0746,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0746
+    },
+    {
+     "match": 20,
+     "top8": [
+      0.0524,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0524
+    }
+   ],
+   "Barcelona": [
+    {
+     "match": 24,
+     "top8": [
+      1.0,
+      1.0,
+      0.979
+     ],
+     "swing": 0.021
+    },
+    {
+     "match": 16,
+     "top8": [
+      1.0,
+      1.0,
+      0.9836
+     ],
+     "swing": 0.0164
+    }
+   ],
+   "Bayern Munich": [
+    {
+     "match": 12,
+     "top8": [
+      0.192,
+      0.0,
+      0.0
+     ],
+     "swing": 0.192
+    },
+    {
+     "match": 23,
+     "top8": [
+      0.1495,
+      0.0,
+      0.0
+     ],
+     "swing": 0.1495
+    }
+   ],
+   "Betis": [
+    {
+     "match": 15,
+     "top8": [
+      0.9964,
+      0.2535,
+      0.1399
+     ],
+     "swing": 0.8564
+    },
+    {
+     "match": 23,
+     "top8": [
+      0.9666,
+      0.3635,
+      0.1999
+     ],
+     "swing": 0.7667
+    }
+   ],
+   "Club Brugge KV (BEL)": [
+    {
+     "match": 8,
+     "top8": [
+      0.2924,
+      0.0003,
+      0.0
+     ],
+     "swing": 0.2924
+    },
+    {
+     "match": 22,
+     "top8": [
+      0.1713,
+      0.0,
+      0.0
+     ],
+     "swing": 0.1713
+    }
+   ],
+   "Como": [
+    {
+     "match": 11,
+     "top8": [
+      1.0,
+      0.674,
+      0.3206
+     ],
+     "swing": 0.6794
+    },
+    {
+     "match": 24,
+     "top8": [
+      1.0,
+      0.7583,
+      0.4485
+     ],
+     "swing": 0.5515
+    }
+   ],
+   "Dortmund": [
+    {
+     "match": 21,
+     "top8": [
+      0.9903,
+      0.5379,
+      0.3534
+     ],
+     "swing": 0.6369
+    },
+    {
+     "match": 3,
+     "top8": [
+      0.9998,
+      0.8766,
+      0.749
+     ],
+     "swing": 0.2509
+    }
+   ],
+   "FC Porto (POR)": [
+    {
+     "match": 27,
+     "top8": [
+      0.3998,
+      0.0005,
+      0.0
+     ],
+     "swing": 0.3998
+    },
+    {
+     "match": 5,
+     "top8": [
+      0.2952,
+      0.0004,
+      0.0
+     ],
+     "swing": 0.2952
+    }
+   ],
+   "FK Bodø/Glimt (NOR)": [
+    {
+     "match": 0,
      "top8": [
       0.0,
       0.0,
@@ -1316,7 +1114,47 @@
      "swing": 0.0
     },
     {
-     "match": 35,
+     "match": 22,
+     "top8": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0
+    }
+   ],
+   "Fenerbahçe (TUR)": [
+    {
+     "match": 20,
+     "top8": [
+      0.1205,
+      0.0,
+      0.0
+     ],
+     "swing": 0.1205
+    },
+    {
+     "match": 9,
+     "top8": [
+      0.0461,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0461
+    }
+   ],
+   "Feyenoord": [
+    {
+     "match": 1,
+     "top8": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0
+    },
+    {
+     "match": 26,
      "top8": [
       0.0,
       0.0,
@@ -1327,397 +1165,65 @@
    ],
    "Galatasaray": [
     {
-     "match": 39,
+     "match": 30,
      "top8": [
-      0.4994,
-      0.0075,
+      0.5593,
+      0.0216,
       0.0
      ],
-     "swing": 0.4993
+     "swing": 0.5592
     },
     {
-     "match": 10,
+     "match": 1,
      "top8": [
-      0.0688,
-      0.0006,
+      0.0761,
+      0.0015,
       0.0
      ],
-     "swing": 0.0688
+     "swing": 0.0761
     }
    ],
    "Inter": [
     {
-     "match": 3,
-     "top8": [
-      0.8575,
-      0.4605,
-      0.2304
-     ],
-     "swing": 0.6272
-    },
-    {
-     "match": 13,
-     "top8": [
-      0.7816,
-      0.3792,
-      0.2334
-     ],
-     "swing": 0.5481
-    },
-    {
-     "match": 44,
-     "top8": [
-      0.5535,
-      0.1915,
-      0.128
-     ],
-     "swing": 0.362
-    }
-   ],
-   "LASK (AUT)": [
-    {
-     "match": 16,
-     "top8": [
-      0.0796,
-      0.0002,
-      0.0
-     ],
-     "swing": 0.0796
-    },
-    {
-     "match": 36,
-     "top8": [
-      0.0141,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0141
-    },
-    {
      "match": 4,
      "top8": [
-      0.0104,
-      0.0,
+      0.8371,
+      0.0086,
       0.0
      ],
-     "swing": 0.0104
-    }
-   ],
-   "Lens": [
-    {
-     "match": 7,
-     "top8": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0
-    },
-    {
-     "match": 23,
-     "top8": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0
-    },
-    {
-     "match": 37,
-     "top8": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0
-    }
-   ],
-   "Lille": [
-    {
-     "match": 8,
-     "top8": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0
-    },
-    {
-     "match": 15,
-     "top8": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0
-    },
-    {
-     "match": 28,
-     "top8": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0
-    }
-   ],
-   "Liverpool": [
-    {
-     "match": 37,
-     "top8": [
-      0.972,
-      0.8088,
-      0.6457
-     ],
-     "swing": 0.3263
-    },
-    {
-     "match": 5,
-     "top8": [
-      0.9705,
-      0.8091,
-      0.6488
-     ],
-     "swing": 0.3216
-    },
-    {
-     "match": 13,
-     "top8": [
-      0.9957,
-      0.925,
-      0.8125
-     ],
-     "swing": 0.1833
-    }
-   ],
-   "Man City": [
-    {
-     "match": 23,
-     "top8": [
-      0.5764,
-      0.063,
-      0.0015
-     ],
-     "swing": 0.5749
-    },
-    {
-     "match": 38,
-     "top8": [
-      0.5653,
-      0.0477,
-      0.0001
-     ],
-     "swing": 0.5653
-    }
-   ],
-   "Man United": [
-    {
-     "match": 21,
-     "top8": [
-      0.015,
-      0.0,
-      0.0
-     ],
-     "swing": 0.015
-    },
-    {
-     "match": 43,
-     "top8": [
-      0.0116,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0116
-    }
-   ],
-   "Napoli": [
-    {
-     "match": 19,
-     "top8": [
-      0.0001,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0001
-    },
-    {
-     "match": 42,
-     "top8": [
-      0.0001,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0001
-    }
-   ],
-   "PSV": [
-    {
-     "match": 6,
-     "top8": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0
-    },
-    {
-     "match": 26,
-     "top8": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0
-    },
-    {
-     "match": 40,
-     "top8": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0
-    }
-   ],
-   "Paris SG": [
-    {
-     "match": 39,
-     "top8": [
-      1.0,
-      0.9439,
-      0.6858
-     ],
-     "swing": 0.3142
-    },
-    {
-     "match": 20,
-     "top8": [
-      1.0,
-      0.9811,
-      0.9153
-     ],
-     "swing": 0.0847
-    }
-   ],
-   "RB Leipzig": [
-    {
-     "match": 22,
-     "top8": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0
+     "swing": 0.8371
     },
     {
      "match": 35,
      "top8": [
-      0.0,
-      0.0,
+      0.4222,
+      0.0044,
       0.0
      ],
-     "swing": 0.0
+     "swing": 0.4178
     }
    ],
-   "Real Madrid": [
+   "LASK (AUT)": [
     {
-     "match": 16,
+     "match": 7,
      "top8": [
-      1.0,
-      0.9987,
-      0.976
-     ],
-     "swing": 0.024
-    },
-    {
-     "match": 34,
-     "top8": [
-      1.0,
-      0.9988,
-      0.9879
-     ],
-     "swing": 0.0121
-    },
-    {
-     "match": 2,
-     "top8": [
-      1.0,
-      1.0,
-      0.9967
-     ],
-     "swing": 0.0033
-    }
-   ],
-   "Roma": [
-    {
-     "match": 11,
-     "top8": [
-      0.0,
+      0.0004,
       0.0,
       0.0
      ],
-     "swing": 0.0
-    },
-    {
-     "match": 28,
-     "top8": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0
-    }
-   ],
-   "Sabah (AZE)": [
-    {
-     "match": 19,
-     "top8": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0
+     "swing": 0.0004
     },
     {
      "match": 27,
      "top8": [
-      0.0,
+      0.0001,
       0.0,
       0.0
      ],
-     "swing": 0.0
+     "swing": 0.0001
     }
    ],
-   "Shakhtar Donetsk": [
-    {
-     "match": 1,
-     "top8": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0
-    },
-    {
-     "match": 22,
-     "top8": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0
-    },
-    {
-     "match": 34,
-     "top8": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0
-    }
-   ],
-   "Slavia Praha": [
+   "Lens": [
     {
      "match": 14,
      "top8": [
@@ -1728,7 +1234,267 @@
      "swing": 0.0
     },
     {
-     "match": 41,
+     "match": 28,
+     "top8": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0
+    }
+   ],
+   "Lille": [
+    {
+     "match": 19,
+     "top8": [
+      0.0001,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0001
+    },
+    {
+     "match": 6,
+     "top8": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0
+    }
+   ],
+   "Liverpool": [
+    {
+     "match": 28,
+     "top8": [
+      0.8929,
+      0.3968,
+      0.2868
+     ],
+     "swing": 0.6061
+    },
+    {
+     "match": 4,
+     "top8": [
+      0.9886,
+      0.7155,
+      0.4939
+     ],
+     "swing": 0.4947
+    }
+   ],
+   "Man City": [
+    {
+     "match": 14,
+     "top8": [
+      0.6155,
+      0.1164,
+      0.0031
+     ],
+     "swing": 0.6124
+    },
+    {
+     "match": 29,
+     "top8": [
+      0.5847,
+      0.0895,
+      0.0002
+     ],
+     "swing": 0.5845
+    }
+   ],
+   "Man United": [
+    {
+     "match": 12,
+     "top8": [
+      0.0339,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0339
+    },
+    {
+     "match": 34,
+     "top8": [
+      0.0264,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0264
+    }
+   ],
+   "Napoli": [
+    {
+     "match": 10,
+     "top8": [
+      0.0001,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0001
+    },
+    {
+     "match": 33,
+     "top8": [
+      0.0001,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0001
+    }
+   ],
+   "PSV": [
+    {
+     "match": 17,
+     "top8": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0
+    },
+    {
+     "match": 31,
+     "top8": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0
+    }
+   ],
+   "Paris SG": [
+    {
+     "match": 30,
+     "top8": [
+      1.0,
+      0.9918,
+      0.7769
+     ],
+     "swing": 0.2231
+    },
+    {
+     "match": 11,
+     "top8": [
+      1.0,
+      0.9965,
+      0.947
+     ],
+     "swing": 0.053
+    }
+   ],
+   "RB Leipzig": [
+    {
+     "match": 13,
+     "top8": [
+      0.0001,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0001
+    },
+    {
+     "match": 26,
+     "top8": [
+      0.0001,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0001
+    }
+   ],
+   "Real Madrid": [
+    {
+     "match": 7,
+     "top8": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "swing": 0.0
+    },
+    {
+     "match": 25,
+     "top8": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "swing": 0.0
+    }
+   ],
+   "Roma": [
+    {
+     "match": 2,
+     "top8": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0
+    },
+    {
+     "match": 19,
+     "top8": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0
+    }
+   ],
+   "Sabah (AZE)": [
+    {
+     "match": 10,
+     "top8": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0
+    },
+    {
+     "match": 18,
+     "top8": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0
+    }
+   ],
+   "Shakhtar Donetsk": [
+    {
+     "match": 25,
+     "top8": [
+      0.0003,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0003
+    },
+    {
+     "match": 13,
+     "top8": [
+      0.0002,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0002
+    }
+   ],
+   "Slavia Praha": [
+    {
+     "match": 5,
+     "top8": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "swing": 0.0
+    },
+    {
+     "match": 32,
      "top8": [
       0.0,
       0.0,
@@ -1739,96 +1505,87 @@
    ],
    "Sporting CP": [
     {
-     "match": 38,
+     "match": 29,
      "top8": [
-      0.4155,
-      0.1422,
-      0.0053
+      0.4833,
+      0.1908,
+      0.0121
      ],
-     "swing": 0.4102
+     "swing": 0.4712
     },
     {
-     "match": 25,
+     "match": 16,
      "top8": [
-      0.3265,
-      0.1073,
-      0.0101
+      0.3934,
+      0.1438,
+      0.0216
      ],
-     "swing": 0.3164
+     "swing": 0.3718
     }
    ],
    "Stuttgart": [
     {
-     "match": 40,
+     "match": 31,
      "top8": [
-      0.1765,
-      0.0073,
-      0.0001
+      0.0004,
+      0.0,
+      0.0
      ],
-     "swing": 0.1764
+     "swing": 0.0004
     },
     {
      "match": 8,
      "top8": [
-      0.1576,
-      0.0078,
-      0.0001
+      0.0003,
+      0.0,
+      0.0
      ],
-     "swing": 0.1575
-    },
-    {
-     "match": 17,
-     "top8": [
-      0.1361,
-      0.0052,
-      0.0001
-     ],
-     "swing": 0.136
+     "swing": 0.0003
     }
    ],
    "Viking (NOR)": [
     {
-     "match": 26,
+     "match": 17,
      "top8": [
-      0.0,
+      0.0001,
       0.0,
       0.0
      ],
-     "swing": 0.0
+     "swing": 0.0001
     },
     {
-     "match": 42,
+     "match": 33,
      "top8": [
-      0.0,
+      0.0001,
       0.0,
       0.0
      ],
-     "swing": 0.0
+     "swing": 0.0001
     }
    ],
    "Villarreal": [
     {
-     "match": 43,
+     "match": 34,
      "top8": [
-      0.124,
-      0.0,
+      0.1954,
+      0.0001,
       0.0
      ],
-     "swing": 0.124
+     "swing": 0.1954
     },
     {
-     "match": 18,
+     "match": 9,
      "top8": [
-      0.1117,
+      0.1833,
       0.0,
       0.0
      ],
-     "swing": 0.1117
+     "swing": 0.1833
     }
    ],
    "ŠK Slovan Bratislava (SVK)": [
     {
-     "match": 1,
+     "match": 6,
      "top8": [
       0.0,
       0.0,
@@ -1837,16 +1594,7 @@
      "swing": 0.0
     },
     {
-     "match": 15,
-     "top8": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "swing": 0.0
-    },
-    {
-     "match": 44,
+     "match": 35,
      "top8": [
       0.0,
       0.0,
@@ -1858,64 +1606,64 @@
   },
   "soon": [
    {
+    "club": "Arsenal",
+    "match": 15,
+    "top8": [
+     0.9675,
+     0.7861,
+     0.0874
+    ],
+    "swing": 0.8802
+   },
+   {
     "club": "Inter",
+    "match": 4,
+    "top8": [
+     0.8371,
+     0.0086,
+     0.0
+    ],
+    "swing": 0.8371
+   },
+   {
+    "club": "Como",
+    "match": 11,
+    "top8": [
+     1.0,
+     0.674,
+     0.3206
+    ],
+    "swing": 0.6794
+   },
+   {
+    "club": "Aston Villa",
     "match": 3,
     "top8": [
-     0.8575,
-     0.4605,
-     0.2304
+     0.6203,
+     0.1107,
+     0.002
     ],
-    "swing": 0.6272
+    "swing": 0.6183
    },
    {
-    "club": "Betis",
-    "match": 0,
+    "club": "Man City",
+    "match": 14,
     "top8": [
-     0.7165,
-     0.2687,
-     0.1199
+     0.6155,
+     0.1164,
+     0.0031
     ],
-    "swing": 0.5966
+    "swing": 0.6124
    },
    {
-    "club": "Liverpool",
-    "match": 5,
+    "club": "Sporting CP",
+    "match": 16,
     "top8": [
-     0.9705,
-     0.8091,
-     0.6488
+     0.3934,
+     0.1438,
+     0.0216
     ],
-    "swing": 0.3216
-   },
-   {
-    "club": "Ath Madrid",
-    "match": 6,
-    "top8": [
-     0.311,
-     0.0176,
-     0.0003
-    ],
-    "swing": 0.3107
-   },
-   {
-    "club": "Arsenal",
-    "match": 2,
-    "top8": [
-     0.9886,
-     0.8931,
-     0.7294
-    ],
-    "swing": 0.2592
-   },
-   {
-    "club": "Stuttgart",
-    "match": 8,
-    "top8": [
-     0.1576,
-     0.0078,
-     0.0001
-    ],
-    "swing": 0.1575
+    "swing": 0.3718
    }
   ]
  }
