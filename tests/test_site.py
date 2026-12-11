@@ -720,7 +720,9 @@ def test_the_live_section_appears_only_when_it_has_something_to_show(open_page, 
 
 def test_kick_off_times_say_which_time_zone_they_are_in(open_page, data):
     import json
-    match = {**data["live"]["upcoming"][0], "kickoff": "2026-11-06 19:30 UTC"}
+    # Made by hand: some days there is no real fixture coming up to borrow.
+    match = {"competition": "E0", "date": "2026-11-06", "kickoff": "2026-11-06 19:30 UTC", "home": "Arsenal", "away": "Chelsea",
+             "p_home": 0.5, "p_draw": 0.25, "p_away": 0.25, "odds_home": 2.0, "odds_draw": 3.6, "odds_away": 4.0}
     body = json.dumps({**data, "live": {**data["live"], "upcoming": [match]}})
     page = open_page(reduced_motion="reduce", timezone_id="Asia/Kolkata", locale="en-GB",
                      routes={"**/data.json": lambda route: route.fulfill(body=body, content_type="application/json")})
@@ -841,14 +843,15 @@ def test_picking_a_club_shows_every_match_it_has_left_most_important_first(open_
     lv = hand_leverage(data)
     page = open_page(reduced_motion="reduce", routes=serve(with_forecast(data, leverage=lv)))
     a = lv["soon"][0]["club"]
-    page.select_option("#mm-pick", label=a.split(" (")[0])
+    shown = lambda club: page.evaluate("(club) => clean(club)", club)  # the picker shows "Paris Saint-Germain", not "Paris SG"
+    page.select_option("#mm-pick", label=shown(a))
     cards = page.locator("#matters .mm-card")
     assert cards.count() == 2
     assert "Tue 24 Nov" in cards.nth(0).text_content() and "Wed 25 Nov" in cards.nth(1).text_content()
     assert "have 2 league-phase matches left" in page.text_content("#mm-lead")
     # A club with nothing left to play says so.
     nothing = next(club["club"] for club in data["forecast"]["clubs"][:3] if not lv["clubs"][club["club"]])
-    page.select_option("#mm-pick", label=nothing.split(" (")[0])
+    page.select_option("#mm-pick", label=shown(nothing))
     assert page.locator("#matters .mm-card").count() == 0 and "no league-phase matches left" in page.text_content("#mm-lead")
     page.select_option("#mm-pick", index=0)  # back to the biggest swings up next
     assert page.locator("#matters .mm-card").count() == 2

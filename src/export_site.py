@@ -28,6 +28,10 @@ SITE = ROOT / "site"
 # The calibration chart uses exactly the same matches, so the two agree and neither drifts
 # as the season in progress adds games.
 EVALUATED_THROUGH = pd.Timestamp("2026-11-02")
+# The matches that evaluation was tested on, saved once. A date cut alone is not enough: the league
+# data sometimes adds an old match late (Vallecano v Ath Bilbao of 10 Oct 2026 arrived in December),
+# and the chart must not count a match the scores table never saw.
+EVALUATED_MATCHES = RESULTS / "evaluated_matches.csv.gz"
 # The season forecast (src/forecast.py) is shown only while it is current: if its data stops arriving,
 # the old forecast must not stay on the page as if it were today's.
 FORECAST_FRESH_DAYS = 14
@@ -57,7 +61,10 @@ def calibration(matches):
     diffs, _ = run_elo(matches, **ELO_SETTINGS)
     elo, outcome = walk_forward_probs(matches, diffs)
     book = matches[["book_home", "book_draw", "book_away"]].to_numpy(float)
-    use = (inside & ~matches.competition.isin(["CL", "EL"])).to_numpy() & ~np.isnan(book).any(axis=1)
+    keys = ["season", "competition", "date", "home", "away"]
+    evaluated = pd.read_csv(EVALUATED_MATCHES, parse_dates=["date"]).assign(evaluated=True)
+    tested = matches[keys].merge(evaluated, on=keys, how="left").evaluated.notna().to_numpy()
+    use = (inside & ~matches.competition.isin(["CL", "EL"])).to_numpy() & ~np.isnan(book).any(axis=1) & tested
     dc = outcome_probs(lam[use], nu[use], settings.rho)
     won = outcome[use] == 0
     return [
