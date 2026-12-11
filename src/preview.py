@@ -71,7 +71,7 @@ def write_preview(data, path):
 
     fig.text(*px(60, 590), f"Every knockout tie since {h['first_season']}, tested against the bookmakers",
              color=MUTED, fontsize=14, va="center")
-    fig.text(*px(1140, 590), "kgadharsh.github.io/ucl-luck", color=INK, fontsize=14, va="center", ha="right",
+    fig.text(*px(1140, 590), "adhdrsh.github.io/ucl-luck", color=INK, fontsize=14, va="center", ha="right",
              family="monospace")
     fig.savefig(path, dpi=DPI, facecolor=PAGE, metadata={"Software": None})
     plt.close(fig)

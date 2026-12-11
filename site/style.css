@@ -12,7 +12,7 @@
   --rule: #16140f;
   --s1: #16140f;      /* ink: Dixon–Coles / main series */
   --on-s1: #f2eee4;
-  --s2: #d23d1c;      /* red: bookmakers / luck / highlight, for marks and large text */
+  --s2: #d23d1c;      /* red: underdogs, luck and the one that stands out (Real Madrid); for marks and large text */
   --red-text: #b8341a; /* red that stays readable at small sizes */
   --wire-red: #ff7a57;
   --wire-dim: #a9a69f;
@@ -83,6 +83,8 @@ body {
 }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
 ::selection { background: var(--s2); color: #fff; }
+.skip { position: absolute; left: 8px; top: -60px; z-index: 40; background: var(--ink); color: var(--page); font: 13px var(--mono); padding: 12px 14px; }
+.skip:focus { top: 8px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .red { color: var(--red-text); }
 
@@ -145,11 +147,9 @@ body::after {
 .brand { font: 800 19px/1 var(--display); font-stretch: 70%; text-transform: uppercase; letter-spacing: .01em; white-space: nowrap; }
 nav { display: flex; gap: 18px; overflow-x: auto; flex: 1; scrollbar-width: none; counter-reset: nav; padding: 6px 4px; margin: 0 -4px; }
 nav::-webkit-scrollbar { display: none; }
-/* On narrow screens the list runs off the edge: fade it there so it reads as scrollable. */
-@media (max-width: 760px) {
-  nav { -webkit-mask-image: linear-gradient(to right, #000 82%, transparent); mask-image: linear-gradient(to right, #000 82%, transparent); }
-  nav.at-end { -webkit-mask-image: none; mask-image: none; }
-}
+/* When the list runs off the edge, fade it there so it reads as scrollable. */
+nav { -webkit-mask-image: linear-gradient(to right, #000 82%, transparent); mask-image: linear-gradient(to right, #000 82%, transparent); }
+nav.at-end { -webkit-mask-image: none; mask-image: none; }
 .to-top {
   position: fixed; right: 16px; bottom: 16px; z-index: 6;
   background: var(--ink); color: var(--page); text-decoration: none;
@@ -268,6 +268,7 @@ h3 { font: 600 12px var(--mono); text-transform: uppercase; letter-spacing: .05e
 .note b { color: var(--ink); }
 
 .chart { width: 100%; position: relative; }
+.chart:focus-visible { outline: 2px solid var(--s2); outline-offset: 4px; }
 .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
 .chart text { font: 11px var(--mono); fill: var(--muted); pointer-events: none; } /* labels never block a hover zone beneath them */
 .chart .label-strong { fill: var(--ink); font-weight: 500; font-size: 12px; }
@@ -329,7 +330,7 @@ select, input[type="search"] {
   border: 0; border-bottom: 2px solid var(--rule); border-radius: 0; padding: 6px 2px; min-height: 36px;
 }
 select:focus-visible, input:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid var(--s2); outline-offset: 2px; }
-.count { color: var(--muted); font: 12px var(--mono); margin: 4px 0 8px; }
+.count { color: var(--muted); font: 12px var(--mono); margin: 4px 0 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; min-height: 32px; }
 .h2h-try { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 4px 0 10px; font: 11px var(--mono); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
 .chip {
   font: 12px var(--mono); color: var(--ink); background: transparent; border: 1px solid var(--rule); border-radius: 0;
@@ -367,7 +368,8 @@ select:focus-visible, input:focus-visible, button:focus-visible, a:focus-visible
 .badge { font: 500 10px var(--mono); text-transform: uppercase; letter-spacing: .05em; color: var(--page); background: var(--red-text); padding: 1px 5px; margin-left: 5px; }
 
 /* ---------- butterfly bracket ---------- */
-.bf-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 32px; margin-top: 12px; }
+.bf-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 14px 32px; margin-top: 12px; }
+.bf-grid > .swing { grid-column: 1 / -1; margin: 0; }
 .bracket { display: flex; flex-direction: column; gap: 18px; }
 .round-title { font: 500 11px var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; margin: 0 0 6px; padding-bottom: 4px; border-bottom: 1px solid var(--rule); }
 .round-ties { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; }
@@ -430,16 +432,15 @@ select:focus-visible, input:focus-visible, button:focus-visible, a:focus-visible
 .meter-row { margin-bottom: 22px; }
 .meter-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; font: 12px var(--mono); text-transform: uppercase; letter-spacing: .04em; color: var(--ink-2); }
 .meter-head b { font: 800 56px/.9 var(--display); font-stretch: 62%; color: var(--ink); text-transform: none; letter-spacing: 0; }
-.meter-row:nth-child(2) .meter-head b { color: var(--s2); }
 .meter { position: relative; height: 14px; background: var(--bar-rest); overflow: hidden; }
 .meter span { position: absolute; left: 0; top: 0; bottom: 0; background: var(--s1); transition: width .25s; }
-.meter span.alt { background: var(--s2); }
+.meter span.alt { background: var(--ink-2); }
 .meter i { position: absolute; top: 5px; height: 4px; background: var(--ink); opacity: .45; }
 #cb-heat .cell { cursor: pointer; }
 .gap-closed { margin: 18px 0 6px; }
 .gap-closed .meter-row { margin-bottom: 14px; }
 .gap-closed .meter-row .meter-head b { font-size: 32px; color: var(--ink); }
-.gap-closed .meter-row.book .meter span { background: var(--s3); }
+.gap-closed .meter-row.book .meter span { background: var(--ink-2); }
 .nerds { margin-top: 18px; border-top: 1px solid var(--border); padding-top: 10px; }
 .nerds summary { cursor: pointer; font: 12px var(--mono); text-transform: uppercase; letter-spacing: .04em; color: var(--ink-2); min-height: 32px; display: flex; align-items: center; }
 .nerds summary:focus-visible { outline: 2px solid var(--s2); outline-offset: 2px; }
@@ -509,6 +510,9 @@ select:focus-visible, input:focus-visible, button:focus-visible, a:focus-visible
 }
 .tip.on { opacity: 1; }
 
+.closing { border-top: 3px solid var(--rule); margin-top: 48px; padding: 17px 0 8px; }
+.closing .lede { max-width: 56ch; margin-bottom: 20px; }
+.closing a.more { display: inline-flex; align-items: center; min-height: 44px; margin: 0; text-decoration: none; }
 .foot { border-top: 3px double var(--rule); margin-top: 40px; color: var(--muted); font: 12px/1.6 var(--mono); padding: 14px 0 56px; }
 .foot p { max-width: 90ch; margin: 0; }
 
@@ -531,7 +535,11 @@ select:focus-visible, input:focus-visible, button:focus-visible, a:focus-visible
   .wire-tag { padding: 0 10px; }
   .split { grid-template-columns: 1fr; }
   .table th, .table td { padding-left: 4px; padding-right: 4px; }
-  .bf-grid { grid-template-columns: 1fr; }
+  /* One column: the result of a pick stays pinned under the header while the bracket and the chart scroll past,
+     so a tap low in the bracket still shows what it did. (A block, not a grid: a grid item only sticks inside its own row.) */
+  .bf-grid { display: block; }
+  .bf-grid > * + * { margin-top: 20px; }
+  .bf-grid > .swing { position: sticky; top: 47px; z-index: 4; background: var(--page); padding: 8px 0; border-bottom: 1px solid var(--rule); }
   .cb-grid { grid-template-columns: 1fr; }
   .round-ties { grid-template-columns: 1fr; }
   .round-ties.one { max-width: none; }
@@ -542,6 +550,16 @@ select:focus-visible, input:focus-visible, button:focus-visible, a:focus-visible
   .team-b { grid-area: b; text-align: right; }
   .split-bar { grid-area: bar; }
   .brand { display: none; }
+  /* Fingers, not cursors: every control is at least 44px tall. */
+  nav { padding-top: 0; padding-bottom: 0; }
+  nav a { padding: 0; line-height: 44px; }
+  nav a::after { bottom: 9px; }
+  .mast-author a { padding: 14px 0; }
+  .theme, .machine-replay, .more, .chip, .bf-pick, .seg button, .cal-view button, select, input[type="search"] { min-height: 44px; }
+  .nerds summary, .filters label.check { min-height: 44px; }
+  .filters label.check { padding-bottom: 0; }
+  .fc-sort { padding-top: 15px; padding-bottom: 15px; }
+  .strip-nav .more { padding: 6px 12px; }
 }
 
 /* ---------- motion ---------- */

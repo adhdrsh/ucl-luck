@@ -253,8 +253,8 @@ def test_keyboard_reaches_the_nav_quickly(open_page):
     page = open_page(reduced_motion="reduce")
     order = page.evaluate("""[...document.querySelectorAll('a[href], button, select, input')]
       .filter((el) => el.tabIndex >= 0 && !el.hidden && el.offsetParent !== null)
-      .slice(0, 5).map((el) => el.id || el.textContent.trim().slice(0, 12))""")
-    assert order == ["Instagram", "LinkedIn", "theme", "wire-pause", "Champions"]
+      .slice(0, 6).map((el) => el.id || el.textContent.trim().slice(0, 12))""")
+    assert order == ["Skip to the ", "Instagram", "LinkedIn", "theme", "wire-pause", "Champions"]
 
 
 def test_a_bracket_pick_keeps_keyboard_focus(open_page):
@@ -833,7 +833,7 @@ def test_the_matches_that_matter_show_each_clubs_chance_for_a_win_a_draw_and_a_l
     assert "Tue 24 Nov" in first.text_content() and a.split(" (")[0] in first.locator(".mm-title").text_content()
     assert [b.text_content() for b in first.locator(".mm-bar b").all()] == ["90%", "60%", "30%"]
     assert [b.get_attribute("aria-label") for b in first.locator(".mm-track").all()] == ["Win: 90%", "Draw: 60%", "Lose: 30%"]
-    assert "60 points" in first.text_content()
+    assert "60 percentage points" in first.text_content()
     assert [round(float(w.replace("%", "")), 1) for w in first.locator(".mm-track span").evaluate_all("els => els.map((e) => e.style.width)")] == [90.0, 60.0, 30.0]
     base = next(club["top8"] for club in data["forecast"]["clubs"] if club["club"] == a)
     assert f"Now: {shown_chance(base)}" in first.text_content()

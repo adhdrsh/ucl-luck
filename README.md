@@ -2,7 +2,7 @@
 
 Every year someone goes out of the Champions League and everyone argues about whether they were unlucky or just not good enough. I wanted an actual number for that. So I built a model, tested it against the bookmakers, and used it to work out how likely every knockout tie since 2012-13 really was before a ball was kicked.
 
-**The dashboard is live at [kgadharsh.github.io/ucl-luck](https://kgadharsh.github.io/ucl-luck/).**
+**The dashboard is live at [adhdrsh.github.io/ucl-luck](https://adhdrsh.github.io/ucl-luck/).**
 
 ![The dashboard's front page: average underdog chance and each champion's chance of its whole run](site/preview.png)
 
