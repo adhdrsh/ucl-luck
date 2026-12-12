@@ -1,0 +1,23 @@
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # The analysis libraries stay pinned to the versions the published results
+    # were produced with, so routine bumps can't quietly change the numbers.
+    ignore:
+      - dependency-name: "pandas"
+      - dependency-name: "numpy"
+      - dependency-name: "scipy"
+      - dependency-name: "matplotlib"
+    groups:
+      pip-minor-and-patch:
+        update-types: ["minor", "patch"]
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      actions:
+        patterns: ["*"]
