@@ -1,6 +1,6 @@
 # Live scorecard
 
-Last updated 2026-12-14 23:03 UTC. Predictions are made before kick-off and never changed afterwards.
+Last updated 2026-12-16 01:26 UTC. Predictions are made before kick-off and never changed afterwards.
 
 - Predictions in the ledger: 235
 - Matches played and scored: 235
