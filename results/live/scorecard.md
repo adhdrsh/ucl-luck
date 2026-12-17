@@ -1,6 +1,6 @@
 # Live scorecard
 
-Last updated 2026-12-16 16:11 UTC. Predictions are made before kick-off and never changed afterwards.
+Last updated 2026-12-17 11:49 UTC. Predictions are made before kick-off and never changed afterwards.
 
 - Predictions in the ledger: 235
 - Matches played and scored: 235
@@ -12,7 +12,7 @@ Against an average big-five club this season, on a neutral pitch.
 
 | Rank | Club | Would score | Would concede | Chance of winning |
 |---|---|---|---|---|
-| 1 | Barcelona | 2.5 | 1.1 | 69% |
+| 1 | Barcelona | 2.5 | 1.0 | 69% |
 | 2 | Bayern Munich | 2.4 | 1.0 | 67% |
 | 3 | Paris SG | 2.1 | 0.8 | 66% |
 | 4 | Arsenal | 1.8 | 0.6 | 66% |
