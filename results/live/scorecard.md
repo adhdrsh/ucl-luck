@@ -1,8 +1,8 @@
 # Live scorecard
 
-Last updated 2026-12-18 11:30 UTC. Predictions are made before kick-off and never changed afterwards.
+Last updated 2026-12-19 10:55 UTC. Predictions are made before kick-off and never changed afterwards.
 
-- Predictions in the ledger: 235
+- Predictions in the ledger: 271
 - Matches played and scored: 235
 - Brier on 235 matches with closing odds: model 0.5934, bookmakers 0.5888 (lower is better)
 
