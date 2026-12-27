@@ -1,6 +1,6 @@
 # Live scorecard
 
-Last updated 2026-12-26 11:49 UTC. Predictions are made before kick-off and never changed afterwards.
+Last updated 2026-12-27 11:57 UTC. Predictions are made before kick-off and never changed afterwards.
 
 - Predictions in the ledger: 281
 - Matches played and scored: 271
@@ -22,7 +22,7 @@ Against an average big-five club this season, on a neutral pitch.
 | 8 | Liverpool | 1.7 | 0.9 | 55% |
 | 9 | Brighton | 1.6 | 0.9 | 52% |
 | 10 | Ath Madrid | 1.7 | 1.1 | 51% |
-| 11 | Roma | 1.6 | 1.0 | 51% |
+| 11 | Roma | 1.6 | 1.0 | 50% |
 | 12 | Brentford | 1.6 | 1.1 | 50% |
 | 13 | Dortmund | 1.6 | 1.0 | 50% |
 | 14 | Leverkusen | 1.7 | 1.1 | 49% |
