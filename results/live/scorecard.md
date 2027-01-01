@@ -1,8 +1,8 @@
 # Live scorecard
 
-Last updated 2026-12-31 13:20 UTC. Predictions are made before kick-off and never changed afterwards.
+Last updated 2027-01-01 13:51 UTC. Predictions are made before kick-off and never changed afterwards.
 
-- Predictions in the ledger: 291
+- Predictions in the ledger: 330
 - Matches played and scored: 291
 - Brier on 291 matches with closing odds: model 0.5879, bookmakers 0.5757 (lower is better)
 
@@ -19,7 +19,7 @@ Against an average big-five club this season, on a neutral pitch.
 | 5 | Real Madrid | 2.0 | 0.9 | 62% |
 | 6 | Man City | 1.9 | 0.9 | 60% |
 | 7 | Inter | 2.0 | 1.1 | 58% |
-| 8 | Liverpool | 1.8 | 0.9 | 56% |
+| 8 | Liverpool | 1.8 | 1.0 | 56% |
 | 9 | Brighton | 1.6 | 0.9 | 53% |
 | 10 | Ath Madrid | 1.7 | 1.1 | 51% |
 | 11 | Roma | 1.6 | 1.0 | 51% |
